@@ -1,5 +1,12 @@
 # WORK.md
 
+## 2026-11-24 — Documentation theme
+
+- The local and CI builds use `bash build.sh --docs --strict`. The build reads `mkdocs.yml` and installs fly-january 0.1.1 with uvx on Python 3.13.
+- The printable guide uses the print-site renderer inside a themed page. Its regression test checks chapters, fragment targets and image paths.
+- The strict build completed with zero warnings. All 14 HTML pages include the Vexy menu and footer and reference the packaged Fly assets.
+- Pytest passed 150 tests with the native Tk smoke test deselected. The full run aborted at that test before and after migration because the macOS session had no display.
+
 ## 2026-06-12
 
 - Added "BUNDLE" to both export format menus. In lines mode it exports

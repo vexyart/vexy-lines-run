@@ -10,6 +10,8 @@
       
       
       
+        <link rel="canonical" href="https://vexy.dev/vexy-lines-run/gui-tour/">
+      
       
         <link rel="prev" href="../installation-troubleshooting/">
       
@@ -20,8 +22,15 @@
         
       
       
-      <link rel="icon" href="../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      
+      
+        
+        
+        
+          <link rel="icon" href="../assets/images/favicon.png">
+        
+      
+      <meta name="generator" content="mkdocs-ProperDocs 1.6.7, mkdocs-materialx-10.1.8">
     
     
       
@@ -29,15 +38,21 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+  
+      <link rel="stylesheet" href="../assets/stylesheets/main.314bbef5.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/palette.a45159b5.min.css">
       
-      
-
+    
+  <link rel="stylesheet" data-fly-photoswipe href="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/photoswipe.css"
+      integrity="sha384-IfxC36XL/toUyJ939C73PcgMuRzAZuIzZxE38drsmO5p6jD7ei+Zx/1oA/0l8ysE" crossorigin="anonymous">
+  <link rel="stylesheet" href="../assets/fly/fly.css?v=24c03d88bb">
 
     
+
+    
+
     
       
     
@@ -57,7 +72,23 @@
 
     
     
+  
+  <script>try{if(sessionStorage.getItem("fly-l2")==="in"){document.documentElement.dataset.flyL2="in";sessionStorage.removeItem("fly-l2")}}catch(e){}</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,200,0,0&icon_names=arrow_back,arrow_forward,dark_mode,light_mode&display=block">
+  <script>try{document.fonts.load('20px "Material Symbols Outlined"',"arrow_backarrow_forwarddark_modelight_mode").then(function(f){if(f.length)document.documentElement.classList.add("fly-msym")})}catch(e){}</script>
+  <link rel="preconnect" href="https://use.typekit.net" crossorigin>
+  <link rel="preconnect" href="https://p.typekit.net" crossorigin>
+  <link rel="stylesheet" href="https://use.typekit.net/cmv5add.css" data-fly-font>
+  <link rel="stylesheet" href="https://use.typekit.net/cna4jfp.css" data-fly-font>
+  <link rel="stylesheet" href="https://use.typekit.net/wck5koo.css" data-fly-font>
+  <script src="https://i.vexy.art/menu/vexy.js" defer></script>
+
   </head>
+  
+  
   
   
     
@@ -67,12 +98,14 @@
     
     
     
-    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="amber" data-md-color-accent="indigo">
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo" data-mx-topbar="glass" class="fly-margin-left fly-chrome-vexy" data-fly-hue="amber">
   
     
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="toc" type="checkbox" id="__toc" autocomplete="off">
     <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
     <label class="md-overlay" for="__drawer"></label>
+    <label class="md-overlay" for="__toc"></label>
     <div data-md-component="skip">
       
         
@@ -86,11 +119,8 @@
     </div>
     
     
-<div class="vexy-top-nav" style="width: 100%;">
-  <script src="https://i.vexy.art/vl/webcode/vexy-lines-menu.js"></script>
-  <vexy-lines-menu></vexy-lines-menu>
-</div>
-
+  <vexy-menu mode="dark" site-label="vexy-lines-run" site-url="https://vexy.dev/vexy-lines-run/" mobile-menu="materialx" mobile-search="materialx"></vexy-menu>
+  
       
 
   
@@ -130,7 +160,7 @@
     
     
     
-    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="amber" data-md-color-accent="indigo"  aria-label="Light mode"  type="radio" name="__palette" id="__palette_0">
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Light mode"  type="radio" name="__palette" id="__palette_0">
     
       <label class="md-header__button md-icon" title="Light mode" for="__palette_1" hidden>
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
@@ -140,7 +170,7 @@
     
     
     
-    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="amber" data-md-color-accent="indigo"  aria-label="Dark mode"  type="radio" name="__palette" id="__palette_1">
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Dark mode"  type="radio" name="__palette" id="__palette_1">
     
       <label class="md-header__button md-icon" title="Dark mode" for="__palette_0" hidden>
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
@@ -154,6 +184,46 @@
       <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
     
     
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10.25 2a8.25 8.25 0 0 1 6.34 13.53l5.69 5.69a.749.749 0 0 1-.326 1.275.75.75 0 0 1-.734-.215l-5.69-5.69A8.25 8.25 0 1 1 10.25 2M3.5 10.25a6.75 6.75 0 1 0 13.5 0 6.75 6.75 0 0 0-13.5 0"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10.25 2a8.25 8.25 0 0 1 6.34 13.53l5.69 5.69a.749.749 0 0 1-.326 1.275.75.75 0 0 1-.734-.215l-5.69-5.69A8.25 8.25 0 1 1 10.25 2M3.5 10.25a6.75 6.75 0 1 0 13.5 0 6.75 6.75 0 0 0-13.5 0"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0">
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
     
     
   </nav>
@@ -191,10 +261,11 @@
     vexy-lines-run
   </label>
   
-  <ul class="md-nav__list" data-md-scrollfix>
+  <ul class="md-nav__list">
     
       
       
+  
   
   
   
@@ -204,7 +275,7 @@
         
   
   
-  <span class="md-ellipsis">
+  <span class="md-ellipsis" title="Overview">
     
   
     Overview
@@ -226,12 +297,13 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../installation/" class="md-nav__link">
         
   
   
-  <span class="md-ellipsis">
+  <span class="md-ellipsis" title="Installation">
     
   
     Installation
@@ -253,12 +325,13 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../installation-troubleshooting/" class="md-nav__link">
         
   
   
-  <span class="md-ellipsis">
+  <span class="md-ellipsis" title="Installation Troubleshooting">
     
   
     Installation Troubleshooting
@@ -278,13 +351,13 @@
       
   
   
+  
     
   
   
   
     <li class="md-nav__item md-nav__item--active">
       
-      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
         
@@ -294,7 +367,7 @@
           
   
   
-  <span class="md-ellipsis">
+  <span class="md-ellipsis" title="GUI Tour">
     
   
     GUI Tour
@@ -312,7 +385,7 @@
         
   
   
-  <span class="md-ellipsis">
+  <span class="md-ellipsis" title="GUI Tour">
     
   
     GUI Tour
@@ -331,14 +404,16 @@
   
   
   
+  
+    
     
   
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
-      Table of contents
+      GUI Tour
     </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+    <ul class="md-nav__list" data-md-component="toc">
       
         <li class="md-nav__item">
   <a href="#window-layout-at-a-glance" class="md-nav__link">
@@ -431,12 +506,13 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../gui-guide/" class="md-nav__link">
         
   
   
-  <span class="md-ellipsis">
+  <span class="md-ellipsis" title="GUI Guide">
     
   
     GUI Guide
@@ -458,12 +534,13 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../video-processing/" class="md-nav__link">
         
   
   
-  <span class="md-ellipsis">
+  <span class="md-ellipsis" title="Video Processing">
     
   
     Video Processing
@@ -485,12 +562,13 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../gui-tech/" class="md-nav__link">
         
   
   
-  <span class="md-ellipsis">
+  <span class="md-ellipsis" title="Technical Details">
     
   
     Technical Details
@@ -512,12 +590,13 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../api-reference/" class="md-nav__link">
         
   
   
-  <span class="md-ellipsis">
+  <span class="md-ellipsis" title="API Reference">
     
   
     API Reference
@@ -539,12 +618,13 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../examples/" class="md-nav__link">
         
   
   
-  <span class="md-ellipsis">
+  <span class="md-ellipsis" title="Examples">
     
   
     Examples
@@ -566,12 +646,13 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../changelog/" class="md-nav__link">
         
   
   
-  <span class="md-ellipsis">
+  <span class="md-ellipsis" title="Changelog">
     
   
     Changelog
@@ -593,15 +674,72 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../STYLE_GUIDE/" class="md-nav__link">
         
   
   
-  <span class="md-ellipsis">
+  <span class="md-ellipsis" title="Style Guide">
     
   
     Style Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis" title="Topics">
+    
+  
+    Topics
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../print_page/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis" title="Print this guide">
+    
+  
+    Print this guide
   
 
     
@@ -631,14 +769,16 @@
   
   
   
+  
+    
     
   
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
-      Table of contents
+      GUI Tour
     </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+    <ul class="md-nav__list" data-md-component="toc">
       
         <li class="md-nav__item">
   <a href="#window-layout-at-a-glance" class="md-nav__link">
@@ -728,15 +868,21 @@
           
             <div class="md-content" data-md-component="content">
               
+                
+
+
+
+  
+
+
+              
               <article class="md-content__inner md-typeset">
                 
                   
 
-
-
-<h1 id="gui-tour">GUI Tour<a class="headerlink" href="#gui-tour" title="Permanent link">&para;</a></h1>
+<h1 id="gui-tour">GUI Tour<a aria-label="Permanent link" class="headerlink" href="#gui-tour" title="Permanent link">&para;</a></h1>
 <p>A quick walkthrough of the three input tabs and the shared controls.</p>
-<h2 id="window-layout-at-a-glance">Window layout at a glance<a class="headerlink" href="#window-layout-at-a-glance" title="Permanent link">&para;</a></h2>
+<h2 id="window-layout-at-a-glance">Window layout at a glance<a aria-label="Permanent link" class="headerlink" href="#window-layout-at-a-glance" title="Permanent link">&para;</a></h2>
 <div class="highlight"><span class="filename">Text Only</span><pre><span></span><code>+--------------------------------------+-----------------+
 |  Tab: Lines | Images | Video         |  Style          |
 |                                      |  End Style      |
@@ -749,7 +895,7 @@
 holds the style picker.  The bottom strip is always visible regardless of
 which tab is active.</p>
 <hr />
-<h2 id="tab-1-lines">Tab 1 — Lines<a class="headerlink" href="#tab-1-lines" title="Permanent link">&para;</a></h2>
+<h2 id="tab-1-lines">Tab 1 — Lines<a aria-label="Permanent link" class="headerlink" href="#tab-1-lines" title="Permanent link">&para;</a></h2>
 <p><strong>Purpose:</strong> batch-export <code>.lines</code> documents as SVG, PNG, JPG, or plain copies.</p>
 <p>What you see:</p>
 <ul>
@@ -768,7 +914,7 @@ which tab is active.</p>
 <p>When the Lines tab is active the Style panel on the right is hidden: <code>.lines</code>
 files carry their own fill structure and do not accept an external style.</p>
 <hr />
-<h2 id="tab-2-images">Tab 2 — Images<a class="headerlink" href="#tab-2-images" title="Permanent link">&para;</a></h2>
+<h2 id="tab-2-images">Tab 2 — Images<a aria-label="Permanent link" class="headerlink" href="#tab-2-images" title="Permanent link">&para;</a></h2>
 <p><strong>Purpose:</strong> apply a Vexy Lines fill style to raster images and export SVG or PNG/JPG.</p>
 <p>What you see:</p>
 <ul>
@@ -788,7 +934,7 @@ files carry their own fill structure and do not accept an external style.</p>
 <p>A style <strong>must</strong> be loaded for image export.  If you export without one, the
 app reports "A style file is required."</p>
 <hr />
-<h2 id="tab-3-video">Tab 3 — Video<a class="headerlink" href="#tab-3-video" title="Permanent link">&para;</a></h2>
+<h2 id="tab-3-video">Tab 3 — Video<a aria-label="Permanent link" class="headerlink" href="#tab-3-video" title="Permanent link">&para;</a></h2>
 <p><strong>Purpose:</strong> per-frame style transfer on video clips, with optional audio passthrough.</p>
 <p>What you see:</p>
 <ul>
@@ -808,7 +954,7 @@ app reports "A style file is required."</p>
 <p>The range slider and text entries stay in sync.  Previews update whenever the
 range changes and show the actual first and last frames extracted via OpenCV.</p>
 <hr />
-<h2 id="style-picker-right-panel">Style picker (right panel)<a class="headerlink" href="#style-picker-right-panel" title="Permanent link">&para;</a></h2>
+<h2 id="style-picker-right-panel">Style picker (right panel)<a aria-label="Permanent link" class="headerlink" href="#style-picker-right-panel" title="Permanent link">&para;</a></h2>
 <p>Two sub-tabs: <strong>Style</strong> and <strong>End Style</strong>.</p>
 <ul>
 <li>Click <strong>+</strong> to pick a <code>.lines</code> file.  A thumbnail appears immediately.</li>
@@ -818,7 +964,7 @@ range changes and show the actual first and last frames extracted via OpenCV.</p
   blend.</li>
 </ul>
 <hr />
-<h2 id="export-controls-bottom-strip">Export controls (bottom strip)<a class="headerlink" href="#export-controls-bottom-strip" title="Permanent link">&para;</a></h2>
+<h2 id="export-controls-bottom-strip">Export controls (bottom strip)<a aria-label="Permanent link" class="headerlink" href="#export-controls-bottom-strip" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
 <tr>
@@ -853,7 +999,7 @@ range changes and show the actual first and last frames extracted via OpenCV.</p
 <p>During export the button label changes to a percentage and status message.
 Click <strong>Stop ■</strong> to abort.</p>
 <hr />
-<h2 id="next-steps">Next steps<a class="headerlink" href="#next-steps" title="Permanent link">&para;</a></h2>
+<h2 id="next-steps">Next steps<a aria-label="Permanent link" class="headerlink" href="#next-steps" title="Permanent link">&para;</a></h2>
 <ul>
 <li><a href="../gui-guide/">Full GUI Guide</a>: every control, every error message, every edge case.</li>
 <li><a href="../video-processing/">Video Processing</a>: the frame pipeline in detail.</li>
@@ -867,6 +1013,17 @@ Click <strong>Stop ■</strong> to abort.</p>
 
 
 
+  <nav class="md-tags" >
+    
+      
+      
+      
+      
+        <a href="../topics/#tag:user-manual" class="md-tag md-tag-icon">User manual</a>
+      
+    
+  </nav>
+
 
 
 
@@ -878,27 +1035,39 @@ Click <strong>Stop ■</strong> to abort.</p>
           
 <script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
         </div>
-        
+          <div class="md-top" data-md-component="top" hidden>
+  <div class="md-top__center">
+    <button type="button" class="md-top__button md-top__button--main" data-md-action="top">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+      <span>Back to top</span>
+    </button>
+    
+      
+      
+      <label class="md-top__button md-top__side md-top__side--nav" for="__drawer" >
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-panel-left" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M9 3v18"/></svg>
+      </label>
+    
+    
+      
+      
+      <label class="md-top__button md-top__side md-top__side--toc" for="__toc" >
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-panel-right" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M15 3v18"/></svg>
+      </label>
+    
+  </div>
+</div>
       </main>
       
+  
         <footer class="md-footer">
   
-  <div class="md-footer-meta md-typeset">
-    <div class="md-footer-meta__inner md-grid">
-      <div class="md-copyright">
   
-  
-    Made with
-    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
-      Material for MkDocs
-    </a>
-  
-</div>
-      
-    </div>
-  </div>
 </footer>
       
+  <vexy-footer mode="dark"></vexy-footer>
+
     </div>
     <div class="md-dialog" data-md-component="dialog">
       <div class="md-dialog__inner md-typeset"></div>
@@ -908,11 +1077,15 @@ Click <strong>Stop ■</strong> to abort.</p>
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["content.code.copy", "navigation.sections"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "code": null, "features": ["navigation.path", "toc.follow", "content.code.copy", "navigation.sections"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "code.collapse": "Collapse", "code.download": "Download", "code.expand": "Expand remaining # lines", "code.select": "Toggle line selection", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+  
+      <script src="../assets/javascripts/bundle.fc193f93.min.js"></script>
       
     
+  <script src="../assets/fly/fly-bridge.js?v=86c9984233"></script>
+  <script type="module" src="../assets/fly/fly.js?v=f51ac22526"></script>
+
   </body>
 </html>

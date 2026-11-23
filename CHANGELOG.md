@@ -1,5 +1,9 @@
 # CHANGELOG.md
 
+## Unreleased
+
+- Site now uses the fly-january 0.1.1 theme (chrome: vexy)
+
 ## 2026-09-25 — Docs Line Edit
 
 - **docs**: Line-edited `README.md` and every `src_docs/` page in the house style: dash glosses replaced with colons or periods, passive phrasing made active, filler removed. No labels, values, or code changed. Rebuilt tracked `docs/`.

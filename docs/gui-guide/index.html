@@ -10,6 +10,8 @@
       
       
       
+        <link rel="canonical" href="https://vexy.dev/vexy-lines-run/gui-guide/">
+      
       
         <link rel="prev" href="../gui-tour/">
       
@@ -20,8 +22,15 @@
         
       
       
-      <link rel="icon" href="../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      
+      
+        
+        
+        
+          <link rel="icon" href="../assets/images/favicon.png">
+        
+      
+      <meta name="generator" content="mkdocs-ProperDocs 1.6.7, mkdocs-materialx-10.1.8">
     
     
       
@@ -29,15 +38,21 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+  
+      <link rel="stylesheet" href="../assets/stylesheets/main.314bbef5.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/palette.a45159b5.min.css">
       
-      
-
+    
+  <link rel="stylesheet" data-fly-photoswipe href="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/photoswipe.css"
+      integrity="sha384-IfxC36XL/toUyJ939C73PcgMuRzAZuIzZxE38drsmO5p6jD7ei+Zx/1oA/0l8ysE" crossorigin="anonymous">
+  <link rel="stylesheet" href="../assets/fly/fly.css?v=24c03d88bb">
 
     
+
+    
+
     
       
     
@@ -57,7 +72,23 @@
 
     
     
+  
+  <script>try{if(sessionStorage.getItem("fly-l2")==="in"){document.documentElement.dataset.flyL2="in";sessionStorage.removeItem("fly-l2")}}catch(e){}</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,200,0,0&icon_names=arrow_back,arrow_forward,dark_mode,light_mode&display=block">
+  <script>try{document.fonts.load('20px "Material Symbols Outlined"',"arrow_backarrow_forwarddark_modelight_mode").then(function(f){if(f.length)document.documentElement.classList.add("fly-msym")})}catch(e){}</script>
+  <link rel="preconnect" href="https://use.typekit.net" crossorigin>
+  <link rel="preconnect" href="https://p.typekit.net" crossorigin>
+  <link rel="stylesheet" href="https://use.typekit.net/cmv5add.css" data-fly-font>
+  <link rel="stylesheet" href="https://use.typekit.net/cna4jfp.css" data-fly-font>
+  <link rel="stylesheet" href="https://use.typekit.net/wck5koo.css" data-fly-font>
+  <script src="https://i.vexy.art/menu/vexy.js" defer></script>
+
   </head>
+  
+  
   
   
     
@@ -67,12 +98,14 @@
     
     
     
-    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="amber" data-md-color-accent="indigo">
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo" data-mx-topbar="glass" class="fly-margin-left fly-chrome-vexy" data-fly-hue="amber">
   
     
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="toc" type="checkbox" id="__toc" autocomplete="off">
     <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
     <label class="md-overlay" for="__drawer"></label>
+    <label class="md-overlay" for="__toc"></label>
     <div data-md-component="skip">
       
         
@@ -86,11 +119,8 @@
     </div>
     
     
-<div class="vexy-top-nav" style="width: 100%;">
-  <script src="https://i.vexy.art/vl/webcode/vexy-lines-menu.js"></script>
-  <vexy-lines-menu></vexy-lines-menu>
-</div>
-
+  <vexy-menu mode="dark" site-label="vexy-lines-run" site-url="https://vexy.dev/vexy-lines-run/" mobile-menu="materialx" mobile-search="materialx"></vexy-menu>
+  
       
 
   
@@ -130,7 +160,7 @@
     
     
     
-    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="amber" data-md-color-accent="indigo"  aria-label="Light mode"  type="radio" name="__palette" id="__palette_0">
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Light mode"  type="radio" name="__palette" id="__palette_0">
     
       <label class="md-header__button md-icon" title="Light mode" for="__palette_1" hidden>
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
@@ -140,7 +170,7 @@
     
     
     
-    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="amber" data-md-color-accent="indigo"  aria-label="Dark mode"  type="radio" name="__palette" id="__palette_1">
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Dark mode"  type="radio" name="__palette" id="__palette_1">
     
       <label class="md-header__button md-icon" title="Dark mode" for="__palette_0" hidden>
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
@@ -154,6 +184,46 @@
       <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
     
     
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10.25 2a8.25 8.25 0 0 1 6.34 13.53l5.69 5.69a.749.749 0 0 1-.326 1.275.75.75 0 0 1-.734-.215l-5.69-5.69A8.25 8.25 0 1 1 10.25 2M3.5 10.25a6.75 6.75 0 1 0 13.5 0 6.75 6.75 0 0 0-13.5 0"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10.25 2a8.25 8.25 0 0 1 6.34 13.53l5.69 5.69a.749.749 0 0 1-.326 1.275.75.75 0 0 1-.734-.215l-5.69-5.69A8.25 8.25 0 1 1 10.25 2M3.5 10.25a6.75 6.75 0 1 0 13.5 0 6.75 6.75 0 0 0-13.5 0"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0">
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
     
     
   </nav>
@@ -191,10 +261,11 @@
     vexy-lines-run
   </label>
   
-  <ul class="md-nav__list" data-md-scrollfix>
+  <ul class="md-nav__list">
     
       
       
+  
   
   
   
@@ -204,7 +275,7 @@
         
   
   
-  <span class="md-ellipsis">
+  <span class="md-ellipsis" title="Overview">
     
   
     Overview
@@ -226,12 +297,13 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../installation/" class="md-nav__link">
         
   
   
-  <span class="md-ellipsis">
+  <span class="md-ellipsis" title="Installation">
     
   
     Installation
@@ -253,12 +325,13 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../installation-troubleshooting/" class="md-nav__link">
         
   
   
-  <span class="md-ellipsis">
+  <span class="md-ellipsis" title="Installation Troubleshooting">
     
   
     Installation Troubleshooting
@@ -280,12 +353,13 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../gui-tour/" class="md-nav__link">
         
   
   
-  <span class="md-ellipsis">
+  <span class="md-ellipsis" title="GUI Tour">
     
   
     GUI Tour
@@ -305,13 +379,13 @@
       
   
   
+  
     
   
   
   
     <li class="md-nav__item md-nav__item--active">
       
-      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
         
@@ -321,7 +395,7 @@
           
   
   
-  <span class="md-ellipsis">
+  <span class="md-ellipsis" title="GUI Guide">
     
   
     GUI Guide
@@ -339,7 +413,7 @@
         
   
   
-  <span class="md-ellipsis">
+  <span class="md-ellipsis" title="GUI Guide">
     
   
     GUI Guide
@@ -358,14 +432,16 @@
   
   
   
+  
+    
     
   
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
-      Table of contents
+      GUI Guide
     </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+    <ul class="md-nav__list" data-md-component="toc">
       
         <li class="md-nav__item">
   <a href="#layout" class="md-nav__link">
@@ -708,12 +784,13 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../video-processing/" class="md-nav__link">
         
   
   
-  <span class="md-ellipsis">
+  <span class="md-ellipsis" title="Video Processing">
     
   
     Video Processing
@@ -735,12 +812,13 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../gui-tech/" class="md-nav__link">
         
   
   
-  <span class="md-ellipsis">
+  <span class="md-ellipsis" title="Technical Details">
     
   
     Technical Details
@@ -762,12 +840,13 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../api-reference/" class="md-nav__link">
         
   
   
-  <span class="md-ellipsis">
+  <span class="md-ellipsis" title="API Reference">
     
   
     API Reference
@@ -789,12 +868,13 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../examples/" class="md-nav__link">
         
   
   
-  <span class="md-ellipsis">
+  <span class="md-ellipsis" title="Examples">
     
   
     Examples
@@ -816,12 +896,13 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../changelog/" class="md-nav__link">
         
   
   
-  <span class="md-ellipsis">
+  <span class="md-ellipsis" title="Changelog">
     
   
     Changelog
@@ -843,15 +924,72 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../STYLE_GUIDE/" class="md-nav__link">
         
   
   
-  <span class="md-ellipsis">
+  <span class="md-ellipsis" title="Style Guide">
     
   
     Style Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis" title="Topics">
+    
+  
+    Topics
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../print_page/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis" title="Print this guide">
+    
+  
+    Print this guide
   
 
     
@@ -881,14 +1019,16 @@
   
   
   
+  
+    
     
   
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
-      Table of contents
+      GUI Guide
     </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+    <ul class="md-nav__list" data-md-component="toc">
       
         <li class="md-nav__item">
   <a href="#layout" class="md-nav__link">
@@ -1228,16 +1368,22 @@
           
             <div class="md-content" data-md-component="content">
               
+                
+
+
+
+  
+
+
+              
               <article class="md-content__inner md-typeset">
                 
                   
 
-
-
-<h1 id="gui-guide">GUI Guide<a class="headerlink" href="#gui-guide" title="Permanent link">&para;</a></h1>
+<h1 id="gui-guide">GUI Guide<a aria-label="Permanent link" class="headerlink" href="#gui-guide" title="Permanent link">&para;</a></h1>
 <p>Three tabs on the left. Style picker on the right. Export controls at the bottom. That's the whole app.</p>
 <p><img alt="The app window showing the Lines tab with files loaded and a lettering preview" src="../images/lines-mode.png" /></p>
-<h2 id="layout">Layout<a class="headerlink" href="#layout" title="Permanent link">&para;</a></h2>
+<h2 id="layout">Layout<a aria-label="Permanent link" class="headerlink" href="#layout" title="Permanent link">&para;</a></h2>
 <div class="highlight"><span class="filename">Text Only</span><pre><span></span><code>+--------------------------------------+-----------------+
 |                                      |                 |
 |  Tab: Lines | Images | Video         |  Style          |
@@ -1250,7 +1396,7 @@
 </code></pre></div>
 <p>The left panel takes roughly two-thirds of the window. The right panel holds your style. The bottom strip handles export.</p>
 <p>The window title reads "Style with Vexy Lines". Default size is 900x700, minimum 960x480. Resize freely: previews, file lists, and path labels adapt automatically.</p>
-<h2 id="menu-bar">Menu bar<a class="headerlink" href="#menu-bar" title="Permanent link">&para;</a></h2>
+<h2 id="menu-bar">Menu bar<a aria-label="Permanent link" class="headerlink" href="#menu-bar" title="Permanent link">&para;</a></h2>
 <p>Six menus sit at the top: <strong>File</strong>, <strong>Lines</strong>, <strong>Image</strong>, <strong>Video</strong>, <strong>Style</strong>, <strong>Export</strong>.</p>
 <table>
 <thead>
@@ -1287,7 +1433,7 @@
 </tbody>
 </table>
 <p>The menu bar mirrors the buttons in the GUI, so you can use menus or buttons interchangeably.</p>
-<h2 id="lines-tab">Lines tab<a class="headerlink" href="#lines-tab" title="Permanent link">&para;</a></h2>
+<h2 id="lines-tab">Lines tab<a aria-label="Permanent link" class="headerlink" href="#lines-tab" title="Permanent link">&para;</a></h2>
 <p>Load <code>.lines</code> files, the native Vexy Lines document format.</p>
 <p><img alt="Lines tab: nine files listed on the left, a purple-and-teal &quot;Vexy Lines&quot; lettering preview on the right" src="../images/lines-mode.png" /></p>
 <p>The left half is a scrollable file list. Click a filename to select it (highlights in blue). The right half shows a preview image extracted from the selected file's embedded data.</p>
@@ -1338,7 +1484,7 @@
 </tbody>
 </table>
 <p>When no files are loaded, the list area shows a dark placeholder.</p>
-<h3 id="ai-rename-layers-fills">AI Rename Layers &amp; Fills<a class="headerlink" href="#ai-rename-layers-fills" title="Permanent link">&para;</a></h3>
+<h3 id="ai-rename-layers-fills">AI Rename Layers &amp; Fills<a aria-label="Permanent link" class="headerlink" href="#ai-rename-layers-fills" title="Permanent link">&para;</a></h3>
 <p><code>.lines</code> documents often carry generic captions such as <code>Layer</code>, <code>Layer 2</code>, <code>Blended</code>, <code>Linear</code>. <strong>Lines ▸ AI Rename Layers &amp; Fills…</strong> (under the Lines menu, after Remove All Lines) renames them to describe what each <a href="https://help.vexy.art/lines/articles/fill-properties-1/">fill</a> actually draws (e.g. <code>car-on-road</code>, <code>top-sky-bridge</code>), then names each <a href="https://help.vexy.art/lines/articles/layers-panel/">layer</a> from the fills it contains. Only the captions change; the artwork is untouched.</p>
 <p>Add at least one <code>.lines</code> file in the Lines tab first. The command operates on the selected file (or the first in the list if none is selected).</p>
 <p><strong>The flow:</strong></p>
@@ -1366,7 +1512,7 @@
 </ul>
 <p><strong>Artifacts:</strong> the inspection images and a <code>rename-plan.json</code> are written to a <code>&lt;stem&gt;-rename/</code> folder beside the input.</p>
 <p>See the full guide: <a href="https://vexy.dev/vexy-lines-apy/ai-rename/">AI-assisted rename of layers &amp; fills</a>. Background on the document model: <a href="https://help.vexy.art/lines/articles/document-structure-overview/">Document Structure</a>.</p>
-<h2 id="images-tab">Images tab<a class="headerlink" href="#images-tab" title="Permanent link">&para;</a></h2>
+<h2 id="images-tab">Images tab<a aria-label="Permanent link" class="headerlink" href="#images-tab" title="Permanent link">&para;</a></h2>
 <p>Load raster images and turn them into vector art.</p>
 <p><img alt="Images tab: eight bear photos listed, a teddy bear preview in the center, and a halftone cat style loaded on the right" src="../images/images-mode.png" /></p>
 <p>Supported formats: PNG, JPG, JPEG, GIF, BMP, TIFF, WEBP, or anything else Pillow can open.</p>
@@ -1374,7 +1520,7 @@
 <p>The screenshot above shows eight bear photos loaded with a halftone cat style (<code>kitty.lines</code>) ready to apply. The preview shows the currently selected photo; the style panel shows what the fill pattern looks like.</p>
 <p><strong>Buttons:</strong> Same as the Lines tab: <strong>+</strong> (add images), <strong>−</strong> (remove selected), <strong>✕</strong> (clear all).</p>
 <p>If style application fails for a particular image (MCP timeout, connection error), the app logs a warning and continues to the next file rather than aborting the entire batch.</p>
-<h2 id="video-tab">Video tab<a class="headerlink" href="#video-tab" title="Permanent link">&para;</a></h2>
+<h2 id="video-tab">Video tab<a aria-label="Permanent link" class="headerlink" href="#video-tab" title="Permanent link">&para;</a></h2>
 <p>Process video frame-by-frame with style transfer.</p>
 <p><img alt="Video tab: first and last frames of a teddy bear video side by side, a range slider set to frames 1–5, and a halftone cat style loaded" src="../images/video-mode.png" /></p>
 <p>Supported video formats: MP4, MOV, MKV, AVI, WEBM.</p>
@@ -1418,7 +1564,7 @@
 </tbody>
 </table>
 <p>The range slider and text entries stay in sync: change one, the other updates. Press Enter or click away from a text entry to apply the value. Values are clamped to valid bounds (1 to total frames). The previews update when the range changes, extracting the actual frames via OpenCV.</p>
-<h3 id="video-processing-workflow">Video processing workflow<a class="headerlink" href="#video-processing-workflow" title="Permanent link">&para;</a></h3>
+<h3 id="video-processing-workflow">Video processing workflow<a aria-label="Permanent link" class="headerlink" href="#video-processing-workflow" title="Permanent link">&para;</a></h3>
 <p>The video pipeline works like this:</p>
 <ol>
 <li><strong>Load</strong>: Open a video file. The app probes it with OpenCV to get resolution, frame rate, frame count, and audio presence.</li>
@@ -1429,7 +1575,7 @@
 <li><strong>PNG</strong> or <strong>JPG</strong>: saves each styled frame as a separate image file (<code>frame_000001.png</code>, etc.)</li>
 <li><strong>Export</strong>: The app extracts each frame, saves it as a temporary PNG, sends it to the Vexy Lines engine via MCP for style transfer, rasterises the resulting SVG, and writes the output. For MP4, frames go through OpenCV's VideoWriter. For individual images, each frame is saved directly.</li>
 </ol>
-<h3 id="audio-passthrough">Audio passthrough<a class="headerlink" href="#audio-passthrough" title="Permanent link">&para;</a></h3>
+<h3 id="audio-passthrough">Audio passthrough<a aria-label="Permanent link" class="headerlink" href="#audio-passthrough" title="Permanent link">&para;</a></h3>
 <p>The audio toggle (♪ switch) appears only when <strong>all five conditions</strong> are met:</p>
 <ol>
 <li>A video with an audio track is loaded</li>
@@ -1440,14 +1586,14 @@
 </ol>
 <p>Why the full-range restriction? Re-encoding a frame subset with the original audio would produce mismatched timing. For partial ranges, the audio is silently dropped.</p>
 <p>When audio passthrough is enabled, the app writes the styled video first, then merges the original audio track using ffmpeg (<code>-c:v copy -c:a aac</code>). This requires ffmpeg to be installed and on your PATH.</p>
-<h2 id="style-picker">Style picker<a class="headerlink" href="#style-picker" title="Permanent link">&para;</a></h2>
+<h2 id="style-picker">Style picker<a aria-label="Permanent link" class="headerlink" href="#style-picker" title="Permanent link">&para;</a></h2>
 <p>The right panel has two tabs: <strong>Style</strong> and <strong>End Style</strong>.</p>
 <p>Click <strong>+</strong> to choose a <code>.lines</code> file. A thumbnail preview extracted from the file appears immediately. The file path displays below, truncated from the left with "…" if it's too long for the panel width.</p>
 <p>Click <strong>✕</strong> to clear the style and return to the placeholder.</p>
-<h3 id="how-styles-work">How styles work<a class="headerlink" href="#how-styles-work" title="Permanent link">&para;</a></h3>
+<h3 id="how-styles-work">How styles work<a aria-label="Permanent link" class="headerlink" href="#how-styles-work" title="Permanent link">&para;</a></h3>
 <p>A <code>.lines</code> file contains a tree of groups, layers, and fills. Each fill is an algorithm (linear, halftone, scribble, spiral, etc.) with numeric parameters. When you apply a style, the app extracts that fill structure and replicates it onto your input image through the MCP API. The Vexy Lines engine then renders each fill algorithm against the image's pixel data, producing an SVG.</p>
 <p>For raster output (PNG, JPG, MP4 frames), the SVG is then rasterised using svglab or resvg-py.</p>
-<h3 id="end-style-and-interpolation">End style and interpolation<a class="headerlink" href="#end-style-and-interpolation" title="Permanent link">&para;</a></h3>
+<h3 id="end-style-and-interpolation">End style and interpolation<a aria-label="Permanent link" class="headerlink" href="#end-style-and-interpolation" title="Permanent link">&para;</a></h3>
 <p>Select a second <code>.lines</code> file in the <strong>End Style</strong> tab to enable style interpolation across a batch:</p>
 <table>
 <thead>
@@ -1473,13 +1619,13 @@
 </table>
 <p>The blend factor <code>t</code> for item <code>i</code> of <code>N</code> total items is <code>i / (N - 1)</code>. Both styles must be structurally compatible: same number of groups, layers, and fills, with matching fill types. If they don't match, the export will report an error ("Start and end styles have incompatible structures").</p>
 <p>This is useful for animated sequences: load 100 frames, set a "clean lines" start style and a "chaotic scribble" end style, and watch the artwork gradually transform.</p>
-<h3 id="style-panel-and-the-lines-tab">Style panel and the Lines tab<a class="headerlink" href="#style-panel-and-the-lines-tab" title="Permanent link">&para;</a></h3>
+<h3 id="style-panel-and-the-lines-tab">Style panel and the Lines tab<a aria-label="Permanent link" class="headerlink" href="#style-panel-and-the-lines-tab" title="Permanent link">&para;</a></h3>
 <p>When the Lines tab is active, the style panel is disabled (grayed out). Lines files carry their own fill structure, so the app disables the style picker to avoid confusion. Switch to Images or Video to enable the style picker.</p>
-<h2 id="export-controls">Export controls<a class="headerlink" href="#export-controls" title="Permanent link">&para;</a></h2>
+<h2 id="export-controls">Export controls<a aria-label="Permanent link" class="headerlink" href="#export-controls" title="Permanent link">&para;</a></h2>
 <p>The bottom strip of the window:</p>
 <div class="highlight"><span class="filename">Text Only</span><pre><span></span><code>Export as [SVG ▾]  [— ▾]  ♪ ○       [Export ▶]
 </code></pre></div>
-<h3 id="format">Format<a class="headerlink" href="#format" title="Permanent link">&para;</a></h3>
+<h3 id="format">Format<a aria-label="Permanent link" class="headerlink" href="#format" title="Permanent link">&para;</a></h3>
 <table>
 <thead>
 <tr>
@@ -1511,10 +1657,10 @@
 </tbody>
 </table>
 <p>The format dropdown always shows all five options. Not every format makes sense on every tab. For example, MP4 only works with video input and LINES only works with .lines input. If you pick an unsupported combination, the export will tell you.</p>
-<h3 id="size">Size<a class="headerlink" href="#size" title="Permanent link">&para;</a></h3>
+<h3 id="size">Size<a aria-label="Permanent link" class="headerlink" href="#size" title="Permanent link">&para;</a></h3>
 <p>Choose output scaling: <strong>1x</strong>, <strong>2x</strong>, <strong>3x</strong>, or <strong>4x</strong>. The multiplier applies to raster and video exports. For 2x, a 1000x800 source produces a 2000x1600 output using Lanczos resampling.</p>
 <p>Disabled (shows "—") for SVG and LINES formats: vector output has no fixed resolution, and LINES is a file copy.</p>
-<h3 id="export-button">Export button<a class="headerlink" href="#export-button" title="Permanent link">&para;</a></h3>
+<h3 id="export-button">Export button<a aria-label="Permanent link" class="headerlink" href="#export-button" title="Permanent link">&para;</a></h3>
 <p>Click <strong>Export ▶</strong> to start. A dialog appears:</p>
 <ul>
 <li><strong>MP4 format:</strong> Save-file dialog. Choose a filename and location</li>
@@ -1522,7 +1668,7 @@
 </ul>
 <p>During export, the button text changes to show progress as a percentage and status message (e.g. "35% Styling bear_03..."). The button is disabled while the export runs. On completion, the button returns to <strong>Export ▶</strong> and re-enables.</p>
 <p>On error, a dialog pops up with the error message.</p>
-<h3 id="error-handling-during-export">Error handling during export<a class="headerlink" href="#error-handling-during-export" title="Permanent link">&para;</a></h3>
+<h3 id="error-handling-during-export">Error handling during export<a aria-label="Permanent link" class="headerlink" href="#error-handling-during-export" title="Permanent link">&para;</a></h3>
 <p>If an export fails, a dialog pops up with the error message. Common causes:</p>
 <ul>
 <li><strong>"MCP error ... Make sure Vexy Lines is running."</strong>: The Vexy Lines app isn't running, or the MCP server on port 47384 isn't responding. Launch Vexy Lines first.</li>
@@ -1533,7 +1679,7 @@
 <li><strong>"SVG export from .lines files requires the Vexy Lines app (MCP)"</strong>: SVG export isn't available in Lines mode. Use Images mode with a style instead, or choose PNG/JPG/LINES format.</li>
 </ul>
 <p>For batch exports (multiple images), a single file failure logs a warning and continues. The export doesn't abort over one bad file.</p>
-<h2 id="drag-and-drop">Drag-and-drop<a class="headerlink" href="#drag-and-drop" title="Permanent link">&para;</a></h2>
+<h2 id="drag-and-drop">Drag-and-drop<a aria-label="Permanent link" class="headerlink" href="#drag-and-drop" title="Permanent link">&para;</a></h2>
 <p>Drop files directly onto the app:</p>
 <table>
 <thead>
@@ -1569,16 +1715,16 @@
 <p>Paths with spaces or special characters work correctly. The app handles both brace-enclosed (<code>{/path/to/my file.png}</code>) and space-separated drop data from tkinterdnd2.</p>
 <p>The app silently ignores duplicate files: drop the same image twice and it appears only once in the list.</p>
 <p>Drag-and-drop requires tkinterdnd2, which is included in the base install. If it's missing (e.g. on some Linux minimal installs), the app still works; you use the file dialogs and menus instead.</p>
-<h2 id="appearance">Appearance<a class="headerlink" href="#appearance" title="Permanent link">&para;</a></h2>
+<h2 id="appearance">Appearance<a aria-label="Permanent link" class="headerlink" href="#appearance" title="Permanent link">&para;</a></h2>
 <p>The <code>launch()</code> function sets CustomTkinter to dark mode. The app uses a dark slate background. Selected files highlight in blue. The Export button uses a red theme (<code>#D32F2F</code> background, <code>#B71C1C</code> on hover).</p>
 <p>Preview images maintain their aspect ratio: a tall narrow image scales to fit within the preview box without stretching. When no image is loaded, the area shows a dark grey placeholder.</p>
 <p>Path labels truncate from the left: a path like <code>/Users/adam/Documents/projects/art/kitty.lines</code> becomes <code>…projects/art/kitty.lines</code> to fit the available width. Labels re-truncate when you resize the window.</p>
-<h2 id="troubleshooting">Troubleshooting<a class="headerlink" href="#troubleshooting" title="Permanent link">&para;</a></h2>
-<h3 id="the-app-launches-but-export-does-nothing">The app launches but export does nothing<a class="headerlink" href="#the-app-launches-but-export-does-nothing" title="Permanent link">&para;</a></h3>
+<h2 id="troubleshooting">Troubleshooting<a aria-label="Permanent link" class="headerlink" href="#troubleshooting" title="Permanent link">&para;</a></h2>
+<h3 id="the-app-launches-but-export-does-nothing">The app launches but export does nothing<a aria-label="Permanent link" class="headerlink" href="#the-app-launches-but-export-does-nothing" title="Permanent link">&para;</a></h3>
 <p>Make sure the <strong>Vexy Lines desktop app</strong> is running. The GUI connects to it via MCP (a JSON-RPC server on <code>localhost:47384</code>). Without the app, no style transfer can happen. Only LINES file copy works without it.</p>
-<h3 id="mcp-error-connection-refused">"MCP error: Connection refused"<a class="headerlink" href="#mcp-error-connection-refused" title="Permanent link">&para;</a></h3>
+<h3 id="mcp-error-connection-refused">"MCP error: Connection refused"<a aria-label="Permanent link" class="headerlink" href="#mcp-error-connection-refused" title="Permanent link">&para;</a></h3>
 <p>The Vexy Lines app isn't running, or its MCP server hasn't started yet. Launch Vexy Lines and wait a few seconds for it to fully load before trying to export.</p>
-<h3 id="export-is-very-slow">Export is very slow<a class="headerlink" href="#export-is-very-slow" title="Permanent link">&para;</a></h3>
+<h3 id="export-is-very-slow">Export is very slow<a aria-label="Permanent link" class="headerlink" href="#export-is-very-slow" title="Permanent link">&para;</a></h3>
 <p>Each frame or image requires a round-trip to the Vexy Lines engine: load image, apply fills, render, export SVG, then rasterise. For video, this happens per frame. A 5-second video at 30fps means 150 round-trips. Tips:</p>
 <ul>
 <li>Use a shorter frame range for testing (narrow the slider to 5-10 frames first)</li>
@@ -1586,13 +1732,13 @@
 <li>Lower DPI in the Vexy Lines app settings reduces render time</li>
 <li>Close other documents in Vexy Lines to free up rendering resources</li>
 </ul>
-<h3 id="drag-and-drop-doesnt-work">Drag-and-drop doesn't work<a class="headerlink" href="#drag-and-drop-doesnt-work" title="Permanent link">&para;</a></h3>
+<h3 id="drag-and-drop-doesnt-work">Drag-and-drop doesn't work<a aria-label="Permanent link" class="headerlink" href="#drag-and-drop-doesnt-work" title="Permanent link">&para;</a></h3>
 <p>This requires tkinterdnd2. If you installed with <code>pip install vexy-lines-run</code>, it should be included. On some Linux distributions, the underlying Tcl/Tk DnD extension may be missing. The app works without drag-and-drop: use the <strong>+</strong> buttons or the menu bar to add files.</p>
-<h3 id="video-has-no-audio-in-the-output">Video has no audio in the output<a class="headerlink" href="#video-has-no-audio-in-the-output" title="Permanent link">&para;</a></h3>
+<h3 id="video-has-no-audio-in-the-output">Video has no audio in the output<a aria-label="Permanent link" class="headerlink" href="#video-has-no-audio-in-the-output" title="Permanent link">&para;</a></h3>
 <p>Audio passthrough requires: (1) MP4 output format, (2) the full frame range selected, (3) the source video must have an audio track, and (4) <strong>ffmpeg</strong> must be installed and available on your PATH. If any condition isn't met, the audio toggle won't appear or audio will be silently dropped.</p>
-<h3 id="preview-images-look-wrong-or-blank">Preview images look wrong or blank<a class="headerlink" href="#preview-images-look-wrong-or-blank" title="Permanent link">&para;</a></h3>
+<h3 id="preview-images-look-wrong-or-blank">Preview images look wrong or blank<a aria-label="Permanent link" class="headerlink" href="#preview-images-look-wrong-or-blank" title="Permanent link">&para;</a></h3>
 <p>Previews are extracted from the <code>.lines</code> file's embedded <code>PreviewDoc</code> data (base64-encoded). If the <code>.lines</code> file was saved without a preview, or the preview data is corrupt, the preview area stays blank. This doesn't affect export, because the style and source image data are separate from the preview.</p>
-<h3 id="window-appears-behind-other-windows">Window appears behind other windows<a class="headerlink" href="#window-appears-behind-other-windows" title="Permanent link">&para;</a></h3>
+<h3 id="window-appears-behind-other-windows">Window appears behind other windows<a aria-label="Permanent link" class="headerlink" href="#window-appears-behind-other-windows" title="Permanent link">&para;</a></h3>
 <p>The app tries to bring itself to the front on launch. If it doesn't appear, check your taskbar/dock. On macOS, the window forces itself to the top briefly then drops back to normal stacking order.</p>
 
 
@@ -1601,6 +1747,17 @@
 
 
 
+
+  <nav class="md-tags" >
+    
+      
+      
+      
+      
+        <a href="../topics/#tag:user-manual" class="md-tag md-tag-icon">User manual</a>
+      
+    
+  </nav>
 
 
 
@@ -1613,27 +1770,39 @@
           
 <script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
         </div>
-        
+          <div class="md-top" data-md-component="top" hidden>
+  <div class="md-top__center">
+    <button type="button" class="md-top__button md-top__button--main" data-md-action="top">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+      <span>Back to top</span>
+    </button>
+    
+      
+      
+      <label class="md-top__button md-top__side md-top__side--nav" for="__drawer" >
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-panel-left" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M9 3v18"/></svg>
+      </label>
+    
+    
+      
+      
+      <label class="md-top__button md-top__side md-top__side--toc" for="__toc" >
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-panel-right" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M15 3v18"/></svg>
+      </label>
+    
+  </div>
+</div>
       </main>
       
+  
         <footer class="md-footer">
   
-  <div class="md-footer-meta md-typeset">
-    <div class="md-footer-meta__inner md-grid">
-      <div class="md-copyright">
   
-  
-    Made with
-    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
-      Material for MkDocs
-    </a>
-  
-</div>
-      
-    </div>
-  </div>
 </footer>
       
+  <vexy-footer mode="dark"></vexy-footer>
+
     </div>
     <div class="md-dialog" data-md-component="dialog">
       <div class="md-dialog__inner md-typeset"></div>
@@ -1643,11 +1812,15 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["content.code.copy", "navigation.sections"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "code": null, "features": ["navigation.path", "toc.follow", "content.code.copy", "navigation.sections"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "code.collapse": "Collapse", "code.download": "Download", "code.expand": "Expand remaining # lines", "code.select": "Toggle line selection", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+  
+      <script src="../assets/javascripts/bundle.fc193f93.min.js"></script>
       
     
+  <script src="../assets/fly/fly-bridge.js?v=86c9984233"></script>
+  <script type="module" src="../assets/fly/fly.js?v=f51ac22526"></script>
+
   </body>
 </html>

@@ -103,7 +103,9 @@ The GUI never deletes job folders automatically. Use the CLI with `--force` to s
 
 ## Full documentation
 
-[Read the docs](https://vexyart.github.io/vexy-lines/vexy-lines-run/) for the complete GUI guide, API reference, and more examples.
+[Read the docs](https://vexy.dev/vexy-lines-run/) for the complete GUI guide, API reference, and more examples.
+
+To rebuild the site locally, run `bash build.sh --docs --strict` with uv installed. The script reads `mkdocs.yml`, applies the fly-january 0.1.1 theme with the Vexy menu and footer, and writes the result to `docs/`.
 
 ## License
 

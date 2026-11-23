@@ -10,6 +10,8 @@
       
       
       
+        <link rel="canonical" href="https://vexy.dev/vexy-lines-run/gui-tech/">
+      
       
         <link rel="prev" href="../video-processing/">
       
@@ -20,8 +22,15 @@
         
       
       
-      <link rel="icon" href="../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      
+      
+        
+        
+        
+          <link rel="icon" href="../assets/images/favicon.png">
+        
+      
+      <meta name="generator" content="mkdocs-ProperDocs 1.6.7, mkdocs-materialx-10.1.8">
     
     
       
@@ -29,15 +38,21 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+  
+      <link rel="stylesheet" href="../assets/stylesheets/main.314bbef5.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/palette.a45159b5.min.css">
       
-      
-
+    
+  <link rel="stylesheet" data-fly-photoswipe href="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/photoswipe.css"
+      integrity="sha384-IfxC36XL/toUyJ939C73PcgMuRzAZuIzZxE38drsmO5p6jD7ei+Zx/1oA/0l8ysE" crossorigin="anonymous">
+  <link rel="stylesheet" href="../assets/fly/fly.css?v=24c03d88bb">
 
     
+
+    
+
     
       
     
@@ -57,7 +72,23 @@
 
     
     
+  
+  <script>try{if(sessionStorage.getItem("fly-l2")==="in"){document.documentElement.dataset.flyL2="in";sessionStorage.removeItem("fly-l2")}}catch(e){}</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,200,0,0&icon_names=arrow_back,arrow_forward,dark_mode,light_mode&display=block">
+  <script>try{document.fonts.load('20px "Material Symbols Outlined"',"arrow_backarrow_forwarddark_modelight_mode").then(function(f){if(f.length)document.documentElement.classList.add("fly-msym")})}catch(e){}</script>
+  <link rel="preconnect" href="https://use.typekit.net" crossorigin>
+  <link rel="preconnect" href="https://p.typekit.net" crossorigin>
+  <link rel="stylesheet" href="https://use.typekit.net/cmv5add.css" data-fly-font>
+  <link rel="stylesheet" href="https://use.typekit.net/cna4jfp.css" data-fly-font>
+  <link rel="stylesheet" href="https://use.typekit.net/wck5koo.css" data-fly-font>
+  <script src="https://i.vexy.art/menu/vexy.js" defer></script>
+
   </head>
+  
+  
   
   
     
@@ -67,12 +98,14 @@
     
     
     
-    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="amber" data-md-color-accent="indigo">
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo" data-mx-topbar="glass" class="fly-margin-left fly-chrome-vexy" data-fly-hue="amber">
   
     
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="toc" type="checkbox" id="__toc" autocomplete="off">
     <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
     <label class="md-overlay" for="__drawer"></label>
+    <label class="md-overlay" for="__toc"></label>
     <div data-md-component="skip">
       
         
@@ -86,11 +119,8 @@
     </div>
     
     
-<div class="vexy-top-nav" style="width: 100%;">
-  <script src="https://i.vexy.art/vl/webcode/vexy-lines-menu.js"></script>
-  <vexy-lines-menu></vexy-lines-menu>
-</div>
-
+  <vexy-menu mode="dark" site-label="vexy-lines-run" site-url="https://vexy.dev/vexy-lines-run/" mobile-menu="materialx" mobile-search="materialx"></vexy-menu>
+  
       
 
   
@@ -130,7 +160,7 @@
     
     
     
-    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="amber" data-md-color-accent="indigo"  aria-label="Light mode"  type="radio" name="__palette" id="__palette_0">
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Light mode"  type="radio" name="__palette" id="__palette_0">
     
       <label class="md-header__button md-icon" title="Light mode" for="__palette_1" hidden>
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
@@ -140,7 +170,7 @@
     
     
     
-    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="amber" data-md-color-accent="indigo"  aria-label="Dark mode"  type="radio" name="__palette" id="__palette_1">
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Dark mode"  type="radio" name="__palette" id="__palette_1">
     
       <label class="md-header__button md-icon" title="Dark mode" for="__palette_0" hidden>
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
@@ -154,6 +184,46 @@
       <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
     
     
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10.25 2a8.25 8.25 0 0 1 6.34 13.53l5.69 5.69a.749.749 0 0 1-.326 1.275.75.75 0 0 1-.734-.215l-5.69-5.69A8.25 8.25 0 1 1 10.25 2M3.5 10.25a6.75 6.75 0 1 0 13.5 0 6.75 6.75 0 0 0-13.5 0"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10.25 2a8.25 8.25 0 0 1 6.34 13.53l5.69 5.69a.749.749 0 0 1-.326 1.275.75.75 0 0 1-.734-.215l-5.69-5.69A8.25 8.25 0 1 1 10.25 2M3.5 10.25a6.75 6.75 0 1 0 13.5 0 6.75 6.75 0 0 0-13.5 0"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0">
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
     
     
   </nav>
@@ -191,10 +261,11 @@
     vexy-lines-run
   </label>
   
-  <ul class="md-nav__list" data-md-scrollfix>
+  <ul class="md-nav__list">
     
       
       
+  
   
   
   
@@ -204,7 +275,7 @@
         
   
   
-  <span class="md-ellipsis">
+  <span class="md-ellipsis" title="Overview">
     
   
     Overview
@@ -226,12 +297,13 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../installation/" class="md-nav__link">
         
   
   
-  <span class="md-ellipsis">
+  <span class="md-ellipsis" title="Installation">
     
   
     Installation
@@ -253,12 +325,13 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../installation-troubleshooting/" class="md-nav__link">
         
   
   
-  <span class="md-ellipsis">
+  <span class="md-ellipsis" title="Installation Troubleshooting">
     
   
     Installation Troubleshooting
@@ -280,12 +353,13 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../gui-tour/" class="md-nav__link">
         
   
   
-  <span class="md-ellipsis">
+  <span class="md-ellipsis" title="GUI Tour">
     
   
     GUI Tour
@@ -307,12 +381,13 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../gui-guide/" class="md-nav__link">
         
   
   
-  <span class="md-ellipsis">
+  <span class="md-ellipsis" title="GUI Guide">
     
   
     GUI Guide
@@ -334,12 +409,13 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../video-processing/" class="md-nav__link">
         
   
   
-  <span class="md-ellipsis">
+  <span class="md-ellipsis" title="Video Processing">
     
   
     Video Processing
@@ -359,13 +435,13 @@
       
   
   
+  
     
   
   
   
     <li class="md-nav__item md-nav__item--active">
       
-      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
         
@@ -375,7 +451,7 @@
           
   
   
-  <span class="md-ellipsis">
+  <span class="md-ellipsis" title="Technical Details">
     
   
     Technical Details
@@ -393,7 +469,7 @@
         
   
   
-  <span class="md-ellipsis">
+  <span class="md-ellipsis" title="Technical Details">
     
   
     Technical Details
@@ -412,14 +488,16 @@
   
   
   
+  
+    
     
   
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
-      Table of contents
+      GUI Technical Documentation
     </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+    <ul class="md-nav__list" data-md-component="toc">
       
         <li class="md-nav__item">
   <a href="#architecture-overview" class="md-nav__link">
@@ -1124,12 +1202,13 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../api-reference/" class="md-nav__link">
         
   
   
-  <span class="md-ellipsis">
+  <span class="md-ellipsis" title="API Reference">
     
   
     API Reference
@@ -1151,12 +1230,13 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../examples/" class="md-nav__link">
         
   
   
-  <span class="md-ellipsis">
+  <span class="md-ellipsis" title="Examples">
     
   
     Examples
@@ -1178,12 +1258,13 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../changelog/" class="md-nav__link">
         
   
   
-  <span class="md-ellipsis">
+  <span class="md-ellipsis" title="Changelog">
     
   
     Changelog
@@ -1205,15 +1286,72 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../STYLE_GUIDE/" class="md-nav__link">
         
   
   
-  <span class="md-ellipsis">
+  <span class="md-ellipsis" title="Style Guide">
     
   
     Style Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis" title="Topics">
+    
+  
+    Topics
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../print_page/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis" title="Print this guide">
+    
+  
+    Print this guide
   
 
     
@@ -1243,14 +1381,16 @@
   
   
   
+  
+    
     
   
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
-      Table of contents
+      GUI Technical Documentation
     </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+    <ul class="md-nav__list" data-md-component="toc">
       
         <li class="md-nav__item">
   <a href="#architecture-overview" class="md-nav__link">
@@ -1952,15 +2092,21 @@
           
             <div class="md-content" data-md-component="content">
               
+                
+
+
+
+  
+
+
+              
               <article class="md-content__inner md-typeset">
                 
                   
 
-
-
-<h1 id="gui-technical-documentation">GUI Technical Documentation<a class="headerlink" href="#gui-technical-documentation" title="Permanent link">&para;</a></h1>
+<h1 id="gui-technical-documentation">GUI Technical Documentation<a aria-label="Permanent link" class="headerlink" href="#gui-technical-documentation" title="Permanent link">&para;</a></h1>
 <p>This document describes the architecture, widget structure, and implementation details of the Vexy Lines Run GUI application.</p>
-<h2 id="architecture-overview">Architecture overview<a class="headerlink" href="#architecture-overview" title="Permanent link">&para;</a></h2>
+<h2 id="architecture-overview">Architecture overview<a aria-label="Permanent link" class="headerlink" href="#architecture-overview" title="Permanent link">&para;</a></h2>
 <p>The GUI is a single-window CustomTkinter application. The <code>App</code> class owns the entire widget tree, manages internal state, and dispatches export work to a background thread via <code>processing.py</code>.</p>
 <div class="highlight"><span class="filename">Text Only</span><pre><span></span><code>launch()
   └─ App.__init__()
@@ -1980,12 +2126,12 @@ User clicks Export ▶
                  └─ on_error   → self.after(0, _export_error)
 </code></pre></div>
 <p>The <code>App</code> class inherits from <code>customtkinter.CTk</code>. When tkinterdnd2 is available, it also mixes in <code>TkinterDnD.DnDWrapper</code> via a dynamically constructed base class tuple and a custom metaclass (<code>_AppMeta</code>).</p>
-<h2 id="widget-hierarchy">Widget hierarchy<a class="headerlink" href="#widget-hierarchy" title="Permanent link">&para;</a></h2>
+<h2 id="widget-hierarchy">Widget hierarchy<a aria-label="Permanent link" class="headerlink" href="#widget-hierarchy" title="Permanent link">&para;</a></h2>
 <p><img alt="GUI Diagram" src="../images/gui-diag.svg" /></p>
-<h3 id="root-level">Root level<a class="headerlink" href="#root-level" title="Permanent link">&para;</a></h3>
+<h3 id="root-level">Root level<a aria-label="Permanent link" class="headerlink" href="#root-level" title="Permanent link">&para;</a></h3>
 <div class="highlight"><span class="filename">Text Only</span><pre><span></span><code>App (customtkinter.CTk + optional TkinterDnD.DnDWrapper)
 ├── CTkMenuBar
-└── root (customtkinter.CTkFrame, fg_color=&quot;transparent&quot;)
+└── root (customtkinter.CTkFrame, fg_color="transparent")
     ├── inputs_tabview (CTkTabview)
     │   ├── Lines Tab
     │   │   ├── content_frame (CTkFrame)
@@ -2008,39 +2154,39 @@ User clicks Export ▶
     │       │   ├── video_first_preview (CTkLabel)
     │       │   └── video_last_preview (CTkLabel)
     │       └── controls_frame (CTkFrame)
-    │           ├── range_row (CTkFrame, fg_color=&quot;transparent&quot;)
+    │           ├── range_row (CTkFrame, fg_color="transparent")
     │           │   ├── video_start_entry (CTkEntry, width=60)
     │           │   ├── video_range_slider (CTkRangeSlider)
     │           │   ├── video_count_label (CTkLabel)
     │           │   └── video_end_entry (CTkEntry, width=60)
-    │           └── path_row (CTkFrame, fg_color=&quot;transparent&quot;)
+    │           └── path_row (CTkFrame, fg_color="transparent")
     │               ├── + button (CTkButton, _choose_video)
     │               ├── video_path_label (CTkLabel)
     │               └── ✕ button (CTkButton, _clear_video)
     ├── styles_tabview (CTkTabview)
-    │   ├── Style Tab (key=&quot;start&quot;)
+    │   ├── Style Tab (key="start")
     │   │   ├── content_frame (CTkFrame)
-    │   │   │   └── _style_previews[&quot;start&quot;] (CTkLabel)
+    │   │   │   └── _style_previews["start"] (CTkLabel)
     │   │   └── controls_frame (CTkFrame)
-    │   │       ├── + button (CTkButton, _choose_style_file(&quot;start&quot;))
-    │   │       ├── _style_labels[&quot;start&quot;] (CTkLabel)
-    │   │       └── ✕ button (CTkButton, _clear_style_file(&quot;start&quot;))
-    │   └── End Style Tab (key=&quot;end&quot;)
+    │   │       ├── + button (CTkButton, _choose_style_file("start"))
+    │   │       ├── _style_labels["start"] (CTkLabel)
+    │   │       └── ✕ button (CTkButton, _clear_style_file("start"))
+    │   └── End Style Tab (key="end")
     │       ├── content_frame (CTkFrame)
-    │       │   └── _style_previews[&quot;end&quot;] (CTkLabel)
+    │       │   └── _style_previews["end"] (CTkLabel)
     │       └── controls_frame (CTkFrame)
-    │           ├── + button (CTkButton, _choose_style_file(&quot;end&quot;))
-    │           ├── _style_labels[&quot;end&quot;] (CTkLabel)
-    │           └── ✕ button (CTkButton, _clear_style_file(&quot;end&quot;))
+    │           ├── + button (CTkButton, _choose_style_file("end"))
+    │           ├── _style_labels["end"] (CTkLabel)
+    │           └── ✕ button (CTkButton, _clear_style_file("end"))
     └── bottom_frame (CTkFrame)
-        ├── &quot;Export as&quot; label (CTkLabel)
+        ├── "Export as" label (CTkLabel)
         ├── format_menu (CTkOptionMenu, values=SVG/PNG/JPG/MP4/LINES)
         ├── size_menu (CTkOptionMenu, values=—/1x/2x/3x/4x)
-        ├── audio_toggle (CTkSwitch, text=&quot;♪&quot;)
-        └── convert_button (CTkButton, text=&quot;Export ▶&quot;)
+        ├── audio_toggle (CTkSwitch, text="♪")
+        └── convert_button (CTkButton, text="Export ▶")
 </code></pre></div>
-<h2 id="key-components">Key components<a class="headerlink" href="#key-components" title="Permanent link">&para;</a></h2>
-<h3 id="1-menu-bar-ctkmenubar">1. Menu bar (<code>CTkMenuBar</code>)<a class="headerlink" href="#1-menu-bar-ctkmenubar" title="Permanent link">&para;</a></h3>
+<h2 id="key-components">Key components<a aria-label="Permanent link" class="headerlink" href="#key-components" title="Permanent link">&para;</a></h2>
+<h3 id="1-menu-bar-ctkmenubar">1. Menu bar (<code>CTkMenuBar</code>)<a aria-label="Permanent link" class="headerlink" href="#1-menu-bar-ctkmenubar" title="Permanent link">&para;</a></h3>
 <p>Built using <code>CTkMenuBar</code> from <code>CTkMenuBarPlus</code> with <code>CustomDropdownMenu</code> for submenu support. Six cascading menus:</p>
 <ul>
 <li><strong>File</strong>: Add Lines, Export ▶, Quit</li>
@@ -2051,34 +2197,34 @@ User clicks Export ▶
 <li><strong>Export</strong>: Export ▶, Location, Format (submenu with SVG/PNG/JPG/MP4/LINES), Size (submenu with 1x/2x/3x/4x), Audio (submenu with On/Off)</li>
 </ul>
 <p>Menu items call the same methods as their button counterparts. The menu helper methods (<code>_menu_add_lines</code>, <code>_menu_add_images</code>, <code>_menu_add_video</code>) first switch to the relevant tab, then open the file dialog.</p>
-<h3 id="2-inputs-panel-inputs_tabview">2. Inputs panel (<code>inputs_tabview</code>)<a class="headerlink" href="#2-inputs-panel-inputs_tabview" title="Permanent link">&para;</a></h3>
+<h3 id="2-inputs-panel-inputs_tabview">2. Inputs panel (<code>inputs_tabview</code>)<a aria-label="Permanent link" class="headerlink" href="#2-inputs-panel-inputs_tabview" title="Permanent link">&para;</a></h3>
 <p>A three-tab <code>CTkTabview</code> switching between input modes:</p>
-<h4 id="lines-tab">Lines tab<a class="headerlink" href="#lines-tab" title="Permanent link">&para;</a></h4>
+<h4 id="lines-tab">Lines tab<a aria-label="Permanent link" class="headerlink" href="#lines-tab" title="Permanent link">&para;</a></h4>
 <ul>
 <li><strong>List frame</strong>: <code>CTkScrollableFrame</code> containing <code>CTkLabel</code> widgets for each .lines file. Click to select (highlighted in blue).</li>
 <li><strong>Preview label</strong>: Shows selected file's embedded preview image via <code>CTkLabel</code> with <code>CTkImage</code>.</li>
 <li><strong>Controls</strong>: +, −, ✕ buttons.</li>
 </ul>
-<h4 id="images-tab">Images tab<a class="headerlink" href="#images-tab" title="Permanent link">&para;</a></h4>
+<h4 id="images-tab">Images tab<a aria-label="Permanent link" class="headerlink" href="#images-tab" title="Permanent link">&para;</a></h4>
 <ul>
 <li><strong>List frame</strong>: Same structure as Lines tab, but for image files.</li>
 <li><strong>Preview label</strong>: Shows selected image thumbnail.</li>
 <li><strong>Controls</strong>: +, −, ✕ buttons.</li>
 </ul>
-<h4 id="video-tab">Video tab<a class="headerlink" href="#video-tab" title="Permanent link">&para;</a></h4>
+<h4 id="video-tab">Video tab<a aria-label="Permanent link" class="headerlink" href="#video-tab" title="Permanent link">&para;</a></h4>
 <ul>
 <li><strong>Previews</strong>: Two side-by-side <code>CTkLabel</code> widgets showing first and last frames of the selected range.</li>
 <li><strong>Range controls</strong>: <code>CTkEntry</code> for start frame, <code>CTkRangeSlider</code> (custom widget), frame count label, <code>CTkEntry</code> for end frame. All on a single row.</li>
 <li><strong>Path controls</strong>: + button, path label (truncated), ✕ button.</li>
 </ul>
-<h3 id="3-styles-panel-styles_tabview">3. Styles panel (<code>styles_tabview</code>)<a class="headerlink" href="#3-styles-panel-styles_tabview" title="Permanent link">&para;</a></h3>
+<h3 id="3-styles-panel-styles_tabview">3. Styles panel (<code>styles_tabview</code>)<a aria-label="Permanent link" class="headerlink" href="#3-styles-panel-styles_tabview" title="Permanent link">&para;</a></h3>
 <p>Two-tab <code>CTkTabview</code> for start/end style selection. Each tab is built by <code>_build_style_picker(tab, key)</code> with:</p>
 <ul>
 <li><strong>Preview</strong>: <code>CTkLabel</code> displaying the style's preview image.</li>
 <li><strong>Controls</strong>: + button, truncated path label, ✕ button.</li>
 </ul>
 <p>The entire panel is disabled (grayed out) when the Lines tab is active. The <code>_update_styles_panel_state()</code> method iterates through all child widgets and sets their state to <code>"disabled"</code> or <code>"normal"</code>.</p>
-<h3 id="4-output-section-bottom_frame">4. Output section (<code>bottom_frame</code>)<a class="headerlink" href="#4-output-section-bottom_frame" title="Permanent link">&para;</a></h3>
+<h3 id="4-output-section-bottom_frame">4. Output section (<code>bottom_frame</code>)<a aria-label="Permanent link" class="headerlink" href="#4-output-section-bottom_frame" title="Permanent link">&para;</a></h3>
 <p>A single horizontal frame with:</p>
 <ul>
 <li><strong>"Export as" label</strong></li>
@@ -2087,8 +2233,8 @@ User clicks Export ▶
 <li><strong>Audio toggle</strong>: <code>CTkSwitch</code> with text "♪". Visibility is conditional (see Audio Toggle Visibility below).</li>
 <li><strong>Export button</strong>: <code>CTkButton</code>, red theme (<code>fg_color="#D32F2F"</code>, <code>hover_color="#B71C1C"</code>), text changes during export to show progress.</li>
 </ul>
-<h2 id="thread-safety">Thread safety<a class="headerlink" href="#thread-safety" title="Permanent link">&para;</a></h2>
-<h3 id="background-export-thread">Background export thread<a class="headerlink" href="#background-export-thread" title="Permanent link">&para;</a></h3>
+<h2 id="thread-safety">Thread safety<a aria-label="Permanent link" class="headerlink" href="#thread-safety" title="Permanent link">&para;</a></h2>
+<h3 id="background-export-thread">Background export thread<a aria-label="Permanent link" class="headerlink" href="#background-export-thread" title="Permanent link">&para;</a></h3>
 <p>Export runs on a daemon <code>threading.Thread</code> spawned from <code>_do_export()</code>. The thread calls <code>process_export()</code> from <code>processing.py</code>, which blocks until complete.</p>
 <p>The three callback parameters use <code>self.after(0, ...)</code> to marshal UI updates back to the main Tk thread:</p>
 <div class="highlight"><pre><span></span><code><span class="n">on_progress</span><span class="o">=</span><span class="k">lambda</span> <span class="n">cur</span><span class="p">,</span> <span class="n">tot</span><span class="p">,</span> <span class="n">msg</span><span class="p">:</span> <span class="bp">self</span><span class="o">.</span><span class="n">after</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">_update_progress</span><span class="p">,</span> <span class="n">cur</span><span class="p">,</span> <span class="n">tot</span><span class="p">,</span> <span class="n">msg</span><span class="p">)</span>
@@ -2096,9 +2242,9 @@ User clicks Export ▶
 <span class="n">on_error</span><span class="o">=</span><span class="k">lambda</span> <span class="n">msg</span><span class="p">:</span> <span class="bp">self</span><span class="o">.</span><span class="n">after</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">_export_error</span><span class="p">,</span> <span class="n">msg</span><span class="p">)</span>
 </code></pre></div>
 <p><code>self.after(0, callback)</code> schedules the callback on the Tk event loop's next iteration, guaranteeing it runs on the main thread. This is the only safe way to update tkinter widgets from a background thread.</p>
-<h3 id="no-abort-mechanism">No abort mechanism<a class="headerlink" href="#no-abort-mechanism" title="Permanent link">&para;</a></h3>
+<h3 id="no-abort-mechanism">No abort mechanism<a aria-label="Permanent link" class="headerlink" href="#no-abort-mechanism" title="Permanent link">&para;</a></h3>
 <p>The current implementation disables the Export button during export but does not provide a way to cancel a running export. There is no <code>abort_event</code> or stop button. The button re-enables on completion or error.</p>
-<h3 id="state-accessed-by-the-background-thread">State accessed by the background thread<a class="headerlink" href="#state-accessed-by-the-background-thread" title="Permanent link">&para;</a></h3>
+<h3 id="state-accessed-by-the-background-thread">State accessed by the background thread<a aria-label="Permanent link" class="headerlink" href="#state-accessed-by-the-background-thread" title="Permanent link">&para;</a></h3>
 <p>The background thread reads (but does not write) these attributes at spawn time via closure:</p>
 <ul>
 <li><code>self._output_path</code></li>
@@ -2108,10 +2254,10 @@ User clicks Export ▶
 <li><code>self._video_range</code></li>
 </ul>
 <p>Because these are read once at thread start and the UI is disabled during export, there are no race conditions.</p>
-<h2 id="customtkinter-theming">CustomTkinter theming<a class="headerlink" href="#customtkinter-theming" title="Permanent link">&para;</a></h2>
-<h3 id="dark-mode">Dark mode<a class="headerlink" href="#dark-mode" title="Permanent link">&para;</a></h3>
+<h2 id="customtkinter-theming">CustomTkinter theming<a aria-label="Permanent link" class="headerlink" href="#customtkinter-theming" title="Permanent link">&para;</a></h2>
+<h3 id="dark-mode">Dark mode<a aria-label="Permanent link" class="headerlink" href="#dark-mode" title="Permanent link">&para;</a></h3>
 <p><code>launch()</code> calls <code>customtkinter.set_appearance_mode("dark")</code> before creating the App. This sets the global theme to dark mode. All CustomTkinter widgets inherit the dark palette automatically.</p>
-<h3 id="color-scheme">Color scheme<a class="headerlink" href="#color-scheme" title="Permanent link">&para;</a></h3>
+<h3 id="color-scheme">Color scheme<a aria-label="Permanent link" class="headerlink" href="#color-scheme" title="Permanent link">&para;</a></h3>
 <table>
 <thead>
 <tr>
@@ -2148,16 +2294,16 @@ User clicks Export ▶
 </tr>
 </tbody>
 </table>
-<h3 id="layout-grid">Layout grid<a class="headerlink" href="#layout-grid" title="Permanent link">&para;</a></h3>
+<h3 id="layout-grid">Layout grid<a aria-label="Permanent link" class="headerlink" href="#layout-grid" title="Permanent link">&para;</a></h3>
 <p>The root frame uses a 2-column, 2-row grid:</p>
 <div class="highlight"><span class="filename">Text Only</span><pre><span></span><code>Column 0 (weight=3): inputs_tabview  | Column 1 (weight=1): styles_tabview
 Row 0 (weight=1):    [tabviews fill available space]
 Row 1 (weight=0):    bottom_frame (spans both columns)
 </code></pre></div>
 <p>The 3:1 weight ratio gives the input panel roughly three-quarters of the width.</p>
-<h2 id="ctkrangeslider-custom-widget">CTkRangeSlider custom widget<a class="headerlink" href="#ctkrangeslider-custom-widget" title="Permanent link">&para;</a></h2>
+<h2 id="ctkrangeslider-custom-widget">CTkRangeSlider custom widget<a aria-label="Permanent link" class="headerlink" href="#ctkrangeslider-custom-widget" title="Permanent link">&para;</a></h2>
 <p>A dual-handle range slider bundled in <code>widgets.py</code>. Ported from Akash Bora's CTkRangeSlider (version 0.3) and bundled to avoid an external dependency.</p>
-<h3 id="implementation">Implementation<a class="headerlink" href="#implementation" title="Permanent link">&para;</a></h3>
+<h3 id="implementation">Implementation<a aria-label="Permanent link" class="headerlink" href="#implementation" title="Permanent link">&para;</a></h3>
 <ul>
 <li><strong>Base class</strong>: <code>CTkBaseClass</code> from CustomTkinter's core widget classes.</li>
 <li><strong>Drawing engine</strong>: A custom <code>CustomDrawEngine</code> class that wraps <code>CTkCanvas</code> and draws rounded rectangles for the track and circular thumbs.</li>
@@ -2168,12 +2314,12 @@ Row 1 (weight=0):    bottom_frame (spans both columns)
 <li><strong>Value clamping</strong>: The low thumb cannot exceed the high thumb and vice versa.</li>
 <li><strong>Step quantization</strong>: When <code>number_of_steps</code> is set, values snap to discrete positions using <code>round(value * steps) / steps</code>.</li>
 </ul>
-<h3 id="integration-with-the-video-tab">Integration with the Video tab<a class="headerlink" href="#integration-with-the-video-tab" title="Permanent link">&para;</a></h3>
+<h3 id="integration-with-the-video-tab">Integration with the Video tab<a aria-label="Permanent link" class="headerlink" href="#integration-with-the-video-tab" title="Permanent link">&para;</a></h3>
 <p>The slider is created with <code>from_=0, to=1</code> and maps to the video's frame range. When the slider value changes (<code>_on_video_slider_change</code>), the normalised 0–1 values are scaled to 1-indexed frame numbers. A <code>_syncing_video_controls</code> flag prevents update loops between the slider and the text entries.</p>
-<h3 id="variable-binding">Variable binding<a class="headerlink" href="#variable-binding" title="Permanent link">&para;</a></h3>
+<h3 id="variable-binding">Variable binding<a aria-label="Permanent link" class="headerlink" href="#variable-binding" title="Permanent link">&para;</a></h3>
 <p>Supports two-way binding with <code>tk.IntVar</code> or <code>tk.DoubleVar</code> via the <code>variables</code> parameter (a tuple of two variables for low and high values). Variable changes update the slider, and slider changes update the variables.</p>
-<h2 id="drag-and-drop-implementation">Drag-and-drop implementation<a class="headerlink" href="#drag-and-drop-implementation" title="Permanent link">&para;</a></h2>
-<h3 id="how-it-works">How it works<a class="headerlink" href="#how-it-works" title="Permanent link">&para;</a></h3>
+<h2 id="drag-and-drop-implementation">Drag-and-drop implementation<a aria-label="Permanent link" class="headerlink" href="#drag-and-drop-implementation" title="Permanent link">&para;</a></h2>
+<h3 id="how-it-works">How it works<a aria-label="Permanent link" class="headerlink" href="#how-it-works" title="Permanent link">&para;</a></h3>
 <p>When tkinterdnd2 is available, <code>_register_drop_targets()</code> registers multiple widgets per tab as drop targets:</p>
 <ol>
 <li>The tab frame itself</li>
@@ -2182,16 +2328,16 @@ Row 1 (weight=0):    bottom_frame (spans both columns)
 <li>For video: both preview labels and the path label</li>
 </ol>
 <p>Each target gets <code>drop_target_register(DND_FILES)</code> and a <code>&lt;&lt;Drop&gt;&gt;</code> event binding to a handler (<code>_on_lines_drop</code>, <code>_on_images_drop</code>, <code>_on_video_drop</code>).</p>
-<h3 id="path-parsing">Path parsing<a class="headerlink" href="#path-parsing" title="Permanent link">&para;</a></h3>
+<h3 id="path-parsing">Path parsing<a aria-label="Permanent link" class="headerlink" href="#path-parsing" title="Permanent link">&para;</a></h3>
 <p>Drop data from tkinterdnd2 can arrive in two formats:
 - Brace-enclosed: <code>{/path/to/my file.png}</code> (paths with spaces)
 - Space-separated: <code>/path/one.png /path/two.png</code></p>
 <p>The drop handlers parse both formats. Duplicate paths are filtered out before adding to the list.</p>
-<h3 id="graceful-degradation">Graceful degradation<a class="headerlink" href="#graceful-degradation" title="Permanent link">&para;</a></h3>
+<h3 id="graceful-degradation">Graceful degradation<a aria-label="Permanent link" class="headerlink" href="#graceful-degradation" title="Permanent link">&para;</a></h3>
 <p>If tkinterdnd2 is not installed, <code>TkinterDnD</code> is set to <code>None</code> at import time, and <code>_register_drop_targets()</code> returns immediately. No error, no crash: the app lacks drag-and-drop. Users can still add files via buttons and menus.</p>
-<h2 id="video-processing-pipeline">Video processing pipeline<a class="headerlink" href="#video-processing-pipeline" title="Permanent link">&para;</a></h2>
+<h2 id="video-processing-pipeline">Video processing pipeline<a aria-label="Permanent link" class="headerlink" href="#video-processing-pipeline" title="Permanent link">&para;</a></h2>
 <p>When the GUI dispatches a video export, the processing module handles the heavy lifting:</p>
-<h3 id="mp4-output-_process_video_to_mp4">MP4 output (<code>_process_video_to_mp4</code>)<a class="headerlink" href="#mp4-output-_process_video_to_mp4" title="Permanent link">&para;</a></h3>
+<h3 id="mp4-output-_process_video_to_mp4">MP4 output (<code>_process_video_to_mp4</code>)<a aria-label="Permanent link" class="headerlink" href="#mp4-output-_process_video_to_mp4" title="Permanent link">&para;</a></h3>
 <div class="highlight"><span class="filename">Text Only</span><pre><span></span><code>For each frame in range:
     1. Read frame from source video (OpenCV VideoCapture)
     2. Save frame as temporary PNG
@@ -2208,31 +2354,31 @@ After all frames:
     Else:
         Move video_only.mp4 to output path
 </code></pre></div>
-<h3 id="frame-image-output-_process_video_to_frames">Frame image output (<code>_process_video_to_frames</code>)<a class="headerlink" href="#frame-image-output-_process_video_to_frames" title="Permanent link">&para;</a></h3>
+<h3 id="frame-image-output-_process_video_to_frames">Frame image output (<code>_process_video_to_frames</code>)<a aria-label="Permanent link" class="headerlink" href="#frame-image-output-_process_video_to_frames" title="Permanent link">&para;</a></h3>
 <p>Same per-frame loop but writes individual image files (<code>frame_000001.svg</code>, <code>frame_000001.png</code>, etc.) instead of feeding into a VideoWriter.</p>
-<h3 id="svg-rasterisation-_svg_to_pil">SVG rasterisation (<code>_svg_to_pil</code>)<a class="headerlink" href="#svg-rasterisation-_svg_to_pil" title="Permanent link">&para;</a></h3>
+<h3 id="svg-rasterisation-_svg_to_pil">SVG rasterisation (<code>_svg_to_pil</code>)<a aria-label="Permanent link" class="headerlink" href="#svg-rasterisation-_svg_to_pil" title="Permanent link">&para;</a></h3>
 <p>Two backends, tried in order:</p>
 <ol>
 <li><strong>svglab</strong>: Parses SVG, sets width/height, calls <code>render()</code>. Handles mm-unit dimensions natively.</li>
 <li><strong>resvg-py</strong> (fallback): Patches mm dimensions to px in the SVG string, writes to a temp file, calls <code>svg_to_bytes()</code>. Decodes PNG bytes with Pillow.</li>
 </ol>
 <p>Both backends resize the result to the target dimensions with Lanczos resampling if needed.</p>
-<h3 id="audio-merge">Audio merge<a class="headerlink" href="#audio-merge" title="Permanent link">&para;</a></h3>
+<h3 id="audio-merge">Audio merge<a aria-label="Permanent link" class="headerlink" href="#audio-merge" title="Permanent link">&para;</a></h3>
 <p>Audio passthrough uses ffmpeg as a subprocess:
 <div class="highlight"><span class="filename">Text Only</span><pre><span></span><code>ffmpeg -y -i video_only.mp4 -i original.mp4 -c:v copy -c:a aac -map 0:v:0 -map 1:a:0 -shortest merged.mp4
 </code></pre></div></p>
 <p>Audio detection uses ffprobe to check for audio streams in the source video. If ffprobe is not available, <code>has_audio</code> defaults to <code>False</code>.</p>
-<h2 id="ui-state-transitions">UI state transitions<a class="headerlink" href="#ui-state-transitions" title="Permanent link">&para;</a></h2>
-<h3 id="tab-switching-_on_inputs_tab_changed">Tab switching (<code>_on_inputs_tab_changed</code>)<a class="headerlink" href="#tab-switching-_on_inputs_tab_changed" title="Permanent link">&para;</a></h3>
+<h2 id="ui-state-transitions">UI state transitions<a aria-label="Permanent link" class="headerlink" href="#ui-state-transitions" title="Permanent link">&para;</a></h2>
+<h3 id="tab-switching-_on_inputs_tab_changed">Tab switching (<code>_on_inputs_tab_changed</code>)<a aria-label="Permanent link" class="headerlink" href="#tab-switching-_on_inputs_tab_changed" title="Permanent link">&para;</a></h3>
 <p>When switching between input tabs:
 1. Update audio toggle visibility (only shown on Video tab with MP4 format and full range)
 2. Update styles panel state (disabled on Lines tab, enabled on Images/Video)</p>
 <p>Note: The format dropdown does <strong>not</strong> filter its options per tab. All five formats (SVG, PNG, JPG, MP4, LINES) are always available.</p>
-<h3 id="format-changes-_on_format_change">Format changes (<code>_on_format_change</code>)<a class="headerlink" href="#format-changes-_on_format_change" title="Permanent link">&para;</a></h3>
+<h3 id="format-changes-_on_format_change">Format changes (<code>_on_format_change</code>)<a aria-label="Permanent link" class="headerlink" href="#format-changes-_on_format_change" title="Permanent link">&para;</a></h3>
 <p>When the export format changes:
 1. Update size dropdown: vector formats (SVG, LINES) disable it and show "—"; raster formats (PNG, JPG, MP4) enable it with 1x–4x options
 2. Update audio toggle visibility</p>
-<h3 id="audio-toggle-visibility-_update_audio_toggle_visibility">Audio toggle visibility (<code>_update_audio_toggle_visibility</code>)<a class="headerlink" href="#audio-toggle-visibility-_update_audio_toggle_visibility" title="Permanent link">&para;</a></h3>
+<h3 id="audio-toggle-visibility-_update_audio_toggle_visibility">Audio toggle visibility (<code>_update_audio_toggle_visibility</code>)<a aria-label="Permanent link" class="headerlink" href="#audio-toggle-visibility-_update_audio_toggle_visibility" title="Permanent link">&para;</a></h3>
 <p>The audio switch is shown only when ALL conditions are true:
 - Video tab is active
 - A video is loaded with frames &gt; 0
@@ -2240,8 +2386,8 @@ After all frames:
 - Export format is MP4
 - Full video range is selected (1 to total frames)</p>
 <p>The visibility check runs on a 300ms polling timer (<code>_poll_active_tab</code>) in addition to being called on tab and format changes.</p>
-<h2 id="responsive-layout">Responsive layout<a class="headerlink" href="#responsive-layout" title="Permanent link">&para;</a></h2>
-<h3 id="resize-handling">Resize handling<a class="headerlink" href="#resize-handling" title="Permanent link">&para;</a></h3>
+<h2 id="responsive-layout">Responsive layout<a aria-label="Permanent link" class="headerlink" href="#responsive-layout" title="Permanent link">&para;</a></h2>
+<h3 id="resize-handling">Resize handling<a aria-label="Permanent link" class="headerlink" href="#resize-handling" title="Permanent link">&para;</a></h3>
 <ol>
 <li><code>&lt;Configure&gt;</code> event fires on any window resize</li>
 <li>A debounced handler (<code>_on_resize</code>) schedules <code>_resize_refresh()</code> after 70ms, cancelling any pending refresh</li>
@@ -2251,13 +2397,13 @@ After all frames:
 <li>Path label truncation (re-calculates character limits based on widget pixel width)</li>
 <li>All preview images are redrawn to fit new container sizes</li>
 </ol>
-<h3 id="path-truncation">Path truncation<a class="headerlink" href="#path-truncation" title="Permanent link">&para;</a></h3>
+<h3 id="path-truncation">Path truncation<a aria-label="Permanent link" class="headerlink" href="#path-truncation" title="Permanent link">&para;</a></h3>
 <p>Two truncation functions:</p>
 <p><strong><code>truncate_start(text, max_chars)</code></strong>: trims leading characters:
 <div class="highlight"><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">truncate_start</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">max_chars</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">20</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
     <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">text</span><span class="p">)</span> <span class="o">&lt;=</span> <span class="n">max_chars</span><span class="p">:</span>
         <span class="k">return</span> <span class="n">text</span>
-    <span class="k">return</span> <span class="sa">f</span><span class="s2">&quot;…</span><span class="si">{</span><span class="n">text</span><span class="p">[</span><span class="o">-</span><span class="n">max_chars</span><span class="p">:]</span><span class="si">}</span><span class="s2">&quot;</span>
+    <span class="k">return</span> <span class="sa">f</span><span class="s2">"…</span><span class="si">{</span><span class="n">text</span><span class="p">[</span><span class="o">-</span><span class="n">max_chars</span><span class="p">:]</span><span class="si">}</span><span class="s2">"</span>
 </code></pre></div></p>
 <p><strong><code>truncate_middle(text, max_width)</code></strong>: replaces the middle with "⋮":
 <div class="highlight"><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">truncate_middle</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">max_width</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
@@ -2266,11 +2412,11 @@ After all frames:
     <span class="n">keep</span> <span class="o">=</span> <span class="n">max_width</span> <span class="o">-</span> <span class="mi">1</span>
     <span class="n">left</span> <span class="o">=</span> <span class="n">keep</span> <span class="o">//</span> <span class="mi">2</span>
     <span class="n">right</span> <span class="o">=</span> <span class="n">keep</span> <span class="o">-</span> <span class="n">left</span>
-    <span class="k">return</span> <span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">text</span><span class="p">[:</span><span class="n">left</span><span class="p">]</span><span class="si">}</span><span class="s2">⋮</span><span class="si">{</span><span class="n">text</span><span class="p">[</span><span class="o">-</span><span class="n">right</span><span class="p">:]</span><span class="si">}</span><span class="s2">&quot;</span>
+    <span class="k">return</span> <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">text</span><span class="p">[:</span><span class="n">left</span><span class="p">]</span><span class="si">}</span><span class="s2">⋮</span><span class="si">{</span><span class="n">text</span><span class="p">[</span><span class="o">-</span><span class="n">right</span><span class="p">:]</span><span class="si">}</span><span class="s2">"</span>
 </code></pre></div></p>
 <p>Font metrics are computed at init time using <code>tkfont.nametofont()</code> on the default CTkLabel font, enabling pixel-accurate truncation calculations.</p>
-<h2 id="state-management">State management<a class="headerlink" href="#state-management" title="Permanent link">&para;</a></h2>
-<h3 id="internal-state-variables">Internal state variables<a class="headerlink" href="#internal-state-variables" title="Permanent link">&para;</a></h3>
+<h2 id="state-management">State management<a aria-label="Permanent link" class="headerlink" href="#state-management" title="Permanent link">&para;</a></h2>
+<h3 id="internal-state-variables">Internal state variables<a aria-label="Permanent link" class="headerlink" href="#internal-state-variables" title="Permanent link">&para;</a></h3>
 <table>
 <thead>
 <tr>
@@ -2362,7 +2508,7 @@ After all frames:
 </tr>
 </tbody>
 </table>
-<h3 id="tkinter-variables">Tkinter variables<a class="headerlink" href="#tkinter-variables" title="Permanent link">&para;</a></h3>
+<h3 id="tkinter-variables">Tkinter variables<a aria-label="Permanent link" class="headerlink" href="#tkinter-variables" title="Permanent link">&para;</a></h3>
 <table>
 <thead>
 <tr>
@@ -2389,8 +2535,8 @@ After all frames:
 </tr>
 </tbody>
 </table>
-<h2 id="window-lifecycle">Window lifecycle<a class="headerlink" href="#window-lifecycle" title="Permanent link">&para;</a></h2>
-<h3 id="initialization">Initialization<a class="headerlink" href="#initialization" title="Permanent link">&para;</a></h3>
+<h2 id="window-lifecycle">Window lifecycle<a aria-label="Permanent link" class="headerlink" href="#window-lifecycle" title="Permanent link">&para;</a></h2>
+<h3 id="initialization">Initialization<a aria-label="Permanent link" class="headerlink" href="#initialization" title="Permanent link">&para;</a></h3>
 <p><code>App.__init__()</code> calls, in order:
 1. <code>super().__init__()</code>: creates the Tk window
 2. TkinterDnD initialization (if available)
@@ -2402,10 +2548,10 @@ After all frames:
 8. Initial state updates (size dropdown, audio toggle, styles panel)
 9. <code>&lt;Configure&gt;</code> event binding for resize handling
 10. Raise to front: <code>lift()</code>, <code>attributes("-topmost", True)</code>, then after 200ms set <code>-topmost</code> back to <code>False</code></p>
-<h3 id="launch">Launch<a class="headerlink" href="#launch" title="Permanent link">&para;</a></h3>
+<h3 id="launch">Launch<a aria-label="Permanent link" class="headerlink" href="#launch" title="Permanent link">&para;</a></h3>
 <p><code>launch()</code> sets dark appearance mode, creates the App, lifts it again (belt and suspenders), and enters <code>mainloop()</code>.</p>
-<h2 id="key-method-architecture">Key method architecture<a class="headerlink" href="#key-method-architecture" title="Permanent link">&para;</a></h2>
-<h3 id="layout-builders">Layout builders<a class="headerlink" href="#layout-builders" title="Permanent link">&para;</a></h3>
+<h2 id="key-method-architecture">Key method architecture<a aria-label="Permanent link" class="headerlink" href="#key-method-architecture" title="Permanent link">&para;</a></h2>
+<h3 id="layout-builders">Layout builders<a aria-label="Permanent link" class="headerlink" href="#layout-builders" title="Permanent link">&para;</a></h3>
 <ul>
 <li><code>_build_layout()</code>: top-level structure (root frame, grid)</li>
 <li><code>_build_menu_bar()</code>: menu construction with CTkMenuBar</li>
@@ -2417,7 +2563,7 @@ After all frames:
 <li><code>_build_style_picker()</code>: reusable per-slot style picker</li>
 <li><code>_build_outputs_section()</code>: export controls bar</li>
 </ul>
-<h3 id="export-flow">Export flow<a class="headerlink" href="#export-flow" title="Permanent link">&para;</a></h3>
+<h3 id="export-flow">Export flow<a aria-label="Permanent link" class="headerlink" href="#export-flow" title="Permanent link">&para;</a></h3>
 <ul>
 <li><code>_do_export()</code>: file dialog, gather state, spawn thread</li>
 <li><code>_run_export()</code>: background thread entry point</li>
@@ -2425,27 +2571,27 @@ After all frames:
 <li><code>_export_complete()</code>: re-enable button (main thread)</li>
 <li><code>_export_error()</code>: re-enable button, show error dialog (main thread)</li>
 </ul>
-<h3 id="video-range-management">Video range management<a class="headerlink" href="#video-range-management" title="Permanent link">&para;</a></h3>
+<h3 id="video-range-management">Video range management<a aria-label="Permanent link" class="headerlink" href="#video-range-management" title="Permanent link">&para;</a></h3>
 <ul>
 <li><code>_set_video_range()</code>: validates and sets range, updates slider/entries/previews</li>
 <li><code>_on_video_slider_change()</code>: handles slider input, converts normalised values to frame numbers</li>
 <li><code>_on_video_entries_submit()</code>: handles text entry input (Return key or focus-out)</li>
 <li><code>_syncing_video_controls</code>: flag to prevent circular updates between slider and entries</li>
 </ul>
-<h3 id="image-management">Image management<a class="headerlink" href="#image-management" title="Permanent link">&para;</a></h3>
+<h3 id="image-management">Image management<a aria-label="Permanent link" class="headerlink" href="#image-management" title="Permanent link">&para;</a></h3>
 <ul>
 <li><code>_set_label_image()</code>: fits and sets a PIL image on a CTkLabel</li>
 <li><code>fit_image_to_box()</code>: aspect-ratio-preserving scale onto a dark canvas</li>
 <li><code>_redraw_*_preview()</code>: refresh specific preview widgets after selection or resize</li>
 </ul>
-<h2 id="file-extension-constants">File extension constants<a class="headerlink" href="#file-extension-constants" title="Permanent link">&para;</a></h2>
+<h2 id="file-extension-constants">File extension constants<a aria-label="Permanent link" class="headerlink" href="#file-extension-constants" title="Permanent link">&para;</a></h2>
 <p>Defined at module level:</p>
-<div class="highlight"><pre><span></span><code><span class="n">IMAGE_EXTENSIONS</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;.png&quot;</span><span class="p">,</span> <span class="s2">&quot;.jpg&quot;</span><span class="p">,</span> <span class="s2">&quot;.jpeg&quot;</span><span class="p">,</span> <span class="s2">&quot;.gif&quot;</span><span class="p">,</span> <span class="s2">&quot;.bmp&quot;</span><span class="p">,</span> <span class="s2">&quot;.tiff&quot;</span><span class="p">,</span> <span class="s2">&quot;.webp&quot;</span><span class="p">}</span>
-<span class="n">VIDEO_EXTENSIONS</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;.mp4&quot;</span><span class="p">,</span> <span class="s2">&quot;.mov&quot;</span><span class="p">,</span> <span class="s2">&quot;.avi&quot;</span><span class="p">,</span> <span class="s2">&quot;.mkv&quot;</span><span class="p">,</span> <span class="s2">&quot;.webm&quot;</span><span class="p">}</span>
-<span class="n">LINES_EXTENSIONS</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;.lines&quot;</span><span class="p">}</span>
+<div class="highlight"><pre><span></span><code><span class="n">IMAGE_EXTENSIONS</span> <span class="o">=</span> <span class="p">{</span><span class="s2">".png"</span><span class="p">,</span> <span class="s2">".jpg"</span><span class="p">,</span> <span class="s2">".jpeg"</span><span class="p">,</span> <span class="s2">".gif"</span><span class="p">,</span> <span class="s2">".bmp"</span><span class="p">,</span> <span class="s2">".tiff"</span><span class="p">,</span> <span class="s2">".webp"</span><span class="p">}</span>
+<span class="n">VIDEO_EXTENSIONS</span> <span class="o">=</span> <span class="p">{</span><span class="s2">".mp4"</span><span class="p">,</span> <span class="s2">".mov"</span><span class="p">,</span> <span class="s2">".avi"</span><span class="p">,</span> <span class="s2">".mkv"</span><span class="p">,</span> <span class="s2">".webm"</span><span class="p">}</span>
+<span class="n">LINES_EXTENSIONS</span> <span class="o">=</span> <span class="p">{</span><span class="s2">".lines"</span><span class="p">}</span>
 </code></pre></div>
-<h2 id="dependencies">Dependencies<a class="headerlink" href="#dependencies" title="Permanent link">&para;</a></h2>
-<h3 id="required-installed-with-the-package">Required (installed with the package)<a class="headerlink" href="#required-installed-with-the-package" title="Permanent link">&para;</a></h3>
+<h2 id="dependencies">Dependencies<a aria-label="Permanent link" class="headerlink" href="#dependencies" title="Permanent link">&para;</a></h2>
+<h3 id="required-installed-with-the-package">Required (installed with the package)<a aria-label="Permanent link" class="headerlink" href="#required-installed-with-the-package" title="Permanent link">&para;</a></h3>
 <table>
 <thead>
 <tr>
@@ -2476,7 +2622,7 @@ After all frames:
 </tr>
 </tbody>
 </table>
-<h3 id="required-for-video-processing">Required for video processing<a class="headerlink" href="#required-for-video-processing" title="Permanent link">&para;</a></h3>
+<h3 id="required-for-video-processing">Required for video processing<a aria-label="Permanent link" class="headerlink" href="#required-for-video-processing" title="Permanent link">&para;</a></h3>
 <table>
 <thead>
 <tr>
@@ -2499,7 +2645,7 @@ After all frames:
 </tr>
 </tbody>
 </table>
-<h3 id="optional">Optional<a class="headerlink" href="#optional" title="Permanent link">&para;</a></h3>
+<h3 id="optional">Optional<a aria-label="Permanent link" class="headerlink" href="#optional" title="Permanent link">&para;</a></h3>
 <table>
 <thead>
 <tr>
@@ -2530,6 +2676,17 @@ After all frames:
 
 
 
+  <nav class="md-tags" >
+    
+      
+      
+      
+      
+        <a href="../topics/#tag:user-manual" class="md-tag md-tag-icon">User manual</a>
+      
+    
+  </nav>
+
 
 
 
@@ -2541,27 +2698,39 @@ After all frames:
           
 <script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
         </div>
-        
+          <div class="md-top" data-md-component="top" hidden>
+  <div class="md-top__center">
+    <button type="button" class="md-top__button md-top__button--main" data-md-action="top">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+      <span>Back to top</span>
+    </button>
+    
+      
+      
+      <label class="md-top__button md-top__side md-top__side--nav" for="__drawer" >
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-panel-left" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M9 3v18"/></svg>
+      </label>
+    
+    
+      
+      
+      <label class="md-top__button md-top__side md-top__side--toc" for="__toc" >
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-panel-right" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M15 3v18"/></svg>
+      </label>
+    
+  </div>
+</div>
       </main>
       
+  
         <footer class="md-footer">
   
-  <div class="md-footer-meta md-typeset">
-    <div class="md-footer-meta__inner md-grid">
-      <div class="md-copyright">
   
-  
-    Made with
-    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
-      Material for MkDocs
-    </a>
-  
-</div>
-      
-    </div>
-  </div>
 </footer>
       
+  <vexy-footer mode="dark"></vexy-footer>
+
     </div>
     <div class="md-dialog" data-md-component="dialog">
       <div class="md-dialog__inner md-typeset"></div>
@@ -2571,11 +2740,15 @@ After all frames:
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["content.code.copy", "navigation.sections"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "code": null, "features": ["navigation.path", "toc.follow", "content.code.copy", "navigation.sections"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "code.collapse": "Collapse", "code.download": "Download", "code.expand": "Expand remaining # lines", "code.select": "Toggle line selection", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+  
+      <script src="../assets/javascripts/bundle.fc193f93.min.js"></script>
       
     
+  <script src="../assets/fly/fly-bridge.js?v=86c9984233"></script>
+  <script type="module" src="../assets/fly/fly.js?v=f51ac22526"></script>
+
   </body>
 </html>

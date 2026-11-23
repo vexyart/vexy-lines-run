@@ -10,6 +10,8 @@
       
       
       
+        <link rel="canonical" href="https://vexy.dev/vexy-lines-run/installation-troubleshooting/">
+      
       
         <link rel="prev" href="../installation/">
       
@@ -20,8 +22,15 @@
         
       
       
-      <link rel="icon" href="../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      
+      
+        
+        
+        
+          <link rel="icon" href="../assets/images/favicon.png">
+        
+      
+      <meta name="generator" content="mkdocs-ProperDocs 1.6.7, mkdocs-materialx-10.1.8">
     
     
       
@@ -29,15 +38,21 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+  
+      <link rel="stylesheet" href="../assets/stylesheets/main.314bbef5.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/palette.a45159b5.min.css">
       
-      
-
+    
+  <link rel="stylesheet" data-fly-photoswipe href="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/photoswipe.css"
+      integrity="sha384-IfxC36XL/toUyJ939C73PcgMuRzAZuIzZxE38drsmO5p6jD7ei+Zx/1oA/0l8ysE" crossorigin="anonymous">
+  <link rel="stylesheet" href="../assets/fly/fly.css?v=24c03d88bb">
 
     
+
+    
+
     
       
     
@@ -57,7 +72,23 @@
 
     
     
+  
+  <script>try{if(sessionStorage.getItem("fly-l2")==="in"){document.documentElement.dataset.flyL2="in";sessionStorage.removeItem("fly-l2")}}catch(e){}</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,200,0,0&icon_names=arrow_back,arrow_forward,dark_mode,light_mode&display=block">
+  <script>try{document.fonts.load('20px "Material Symbols Outlined"',"arrow_backarrow_forwarddark_modelight_mode").then(function(f){if(f.length)document.documentElement.classList.add("fly-msym")})}catch(e){}</script>
+  <link rel="preconnect" href="https://use.typekit.net" crossorigin>
+  <link rel="preconnect" href="https://p.typekit.net" crossorigin>
+  <link rel="stylesheet" href="https://use.typekit.net/cmv5add.css" data-fly-font>
+  <link rel="stylesheet" href="https://use.typekit.net/cna4jfp.css" data-fly-font>
+  <link rel="stylesheet" href="https://use.typekit.net/wck5koo.css" data-fly-font>
+  <script src="https://i.vexy.art/menu/vexy.js" defer></script>
+
   </head>
+  
+  
   
   
     
@@ -67,12 +98,14 @@
     
     
     
-    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="amber" data-md-color-accent="indigo">
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo" data-mx-topbar="glass" class="fly-margin-left fly-chrome-vexy" data-fly-hue="amber">
   
     
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="toc" type="checkbox" id="__toc" autocomplete="off">
     <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
     <label class="md-overlay" for="__drawer"></label>
+    <label class="md-overlay" for="__toc"></label>
     <div data-md-component="skip">
       
         
@@ -86,11 +119,8 @@
     </div>
     
     
-<div class="vexy-top-nav" style="width: 100%;">
-  <script src="https://i.vexy.art/vl/webcode/vexy-lines-menu.js"></script>
-  <vexy-lines-menu></vexy-lines-menu>
-</div>
-
+  <vexy-menu mode="dark" site-label="vexy-lines-run" site-url="https://vexy.dev/vexy-lines-run/" mobile-menu="materialx" mobile-search="materialx"></vexy-menu>
+  
       
 
   
@@ -130,7 +160,7 @@
     
     
     
-    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="amber" data-md-color-accent="indigo"  aria-label="Light mode"  type="radio" name="__palette" id="__palette_0">
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Light mode"  type="radio" name="__palette" id="__palette_0">
     
       <label class="md-header__button md-icon" title="Light mode" for="__palette_1" hidden>
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
@@ -140,7 +170,7 @@
     
     
     
-    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="amber" data-md-color-accent="indigo"  aria-label="Dark mode"  type="radio" name="__palette" id="__palette_1">
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Dark mode"  type="radio" name="__palette" id="__palette_1">
     
       <label class="md-header__button md-icon" title="Dark mode" for="__palette_0" hidden>
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
@@ -154,6 +184,46 @@
       <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
     
     
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10.25 2a8.25 8.25 0 0 1 6.34 13.53l5.69 5.69a.749.749 0 0 1-.326 1.275.75.75 0 0 1-.734-.215l-5.69-5.69A8.25 8.25 0 1 1 10.25 2M3.5 10.25a6.75 6.75 0 1 0 13.5 0 6.75 6.75 0 0 0-13.5 0"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10.25 2a8.25 8.25 0 0 1 6.34 13.53l5.69 5.69a.749.749 0 0 1-.326 1.275.75.75 0 0 1-.734-.215l-5.69-5.69A8.25 8.25 0 1 1 10.25 2M3.5 10.25a6.75 6.75 0 1 0 13.5 0 6.75 6.75 0 0 0-13.5 0"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0">
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
     
     
   </nav>
@@ -191,10 +261,11 @@
     vexy-lines-run
   </label>
   
-  <ul class="md-nav__list" data-md-scrollfix>
+  <ul class="md-nav__list">
     
       
       
+  
   
   
   
@@ -204,7 +275,7 @@
         
   
   
-  <span class="md-ellipsis">
+  <span class="md-ellipsis" title="Overview">
     
   
     Overview
@@ -226,12 +297,13 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../installation/" class="md-nav__link">
         
   
   
-  <span class="md-ellipsis">
+  <span class="md-ellipsis" title="Installation">
     
   
     Installation
@@ -251,13 +323,13 @@
       
   
   
+  
     
   
   
   
     <li class="md-nav__item md-nav__item--active">
       
-      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
         
@@ -267,7 +339,7 @@
           
   
   
-  <span class="md-ellipsis">
+  <span class="md-ellipsis" title="Installation Troubleshooting">
     
   
     Installation Troubleshooting
@@ -285,7 +357,7 @@
         
   
   
-  <span class="md-ellipsis">
+  <span class="md-ellipsis" title="Installation Troubleshooting">
     
   
     Installation Troubleshooting
@@ -304,14 +376,16 @@
   
   
   
+  
+    
     
   
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
-      Table of contents
+      Installation Troubleshooting
     </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+    <ul class="md-nav__list" data-md-component="toc">
       
         <li class="md-nav__item">
   <a href="#windows" class="md-nav__link">
@@ -577,12 +651,13 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../gui-tour/" class="md-nav__link">
         
   
   
-  <span class="md-ellipsis">
+  <span class="md-ellipsis" title="GUI Tour">
     
   
     GUI Tour
@@ -604,12 +679,13 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../gui-guide/" class="md-nav__link">
         
   
   
-  <span class="md-ellipsis">
+  <span class="md-ellipsis" title="GUI Guide">
     
   
     GUI Guide
@@ -631,12 +707,13 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../video-processing/" class="md-nav__link">
         
   
   
-  <span class="md-ellipsis">
+  <span class="md-ellipsis" title="Video Processing">
     
   
     Video Processing
@@ -658,12 +735,13 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../gui-tech/" class="md-nav__link">
         
   
   
-  <span class="md-ellipsis">
+  <span class="md-ellipsis" title="Technical Details">
     
   
     Technical Details
@@ -685,12 +763,13 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../api-reference/" class="md-nav__link">
         
   
   
-  <span class="md-ellipsis">
+  <span class="md-ellipsis" title="API Reference">
     
   
     API Reference
@@ -712,12 +791,13 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../examples/" class="md-nav__link">
         
   
   
-  <span class="md-ellipsis">
+  <span class="md-ellipsis" title="Examples">
     
   
     Examples
@@ -739,12 +819,13 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../changelog/" class="md-nav__link">
         
   
   
-  <span class="md-ellipsis">
+  <span class="md-ellipsis" title="Changelog">
     
   
     Changelog
@@ -766,15 +847,72 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../STYLE_GUIDE/" class="md-nav__link">
         
   
   
-  <span class="md-ellipsis">
+  <span class="md-ellipsis" title="Style Guide">
     
   
     Style Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis" title="Topics">
+    
+  
+    Topics
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../print_page/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis" title="Print this guide">
+    
+  
+    Print this guide
   
 
     
@@ -804,14 +942,16 @@
   
   
   
+  
+    
     
   
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
-      Table of contents
+      Installation Troubleshooting
     </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+    <ul class="md-nav__list" data-md-component="toc">
       
         <li class="md-nav__item">
   <a href="#windows" class="md-nav__link">
@@ -1074,17 +1214,23 @@
           
             <div class="md-content" data-md-component="content">
               
+                
+
+
+
+  
+
+
+              
               <article class="md-content__inner md-typeset">
                 
                   
 
-
-
-<h1 id="installation-troubleshooting">Installation Troubleshooting<a class="headerlink" href="#installation-troubleshooting" title="Permanent link">&para;</a></h1>
+<h1 id="installation-troubleshooting">Installation Troubleshooting<a aria-label="Permanent link" class="headerlink" href="#installation-troubleshooting" title="Permanent link">&para;</a></h1>
 <p>Platform-specific issues and fixes for <code>vexy-lines-run</code>.</p>
 <hr />
-<h2 id="windows">Windows<a class="headerlink" href="#windows" title="Permanent link">&para;</a></h2>
-<h3 id="tkinterdnd2-drag-and-drop-not-working">tkinterdnd2 — drag-and-drop not working<a class="headerlink" href="#tkinterdnd2-drag-and-drop-not-working" title="Permanent link">&para;</a></h3>
+<h2 id="windows">Windows<a aria-label="Permanent link" class="headerlink" href="#windows" title="Permanent link">&para;</a></h2>
+<h3 id="tkinterdnd2-drag-and-drop-not-working">tkinterdnd2 — drag-and-drop not working<a aria-label="Permanent link" class="headerlink" href="#tkinterdnd2-drag-and-drop-not-working" title="Permanent link">&para;</a></h3>
 <p><code>tkinterdnd2</code> ships a pre-built <code>tkdnd</code> Tcl extension inside the wheel.  On
 Windows, the DLL must be on a path that Tcl can find.</p>
 <p><strong>Symptom:</strong> The app launches but dropping files onto the window does nothing,
@@ -1110,18 +1256,18 @@ Install the matching version or upgrade Python to one that ships Tcl 9.</p>
 <p><strong>Workaround:</strong> The app works without drag-and-drop.  Use the <strong>+</strong> buttons or
 the menu bar to add files.</p>
 <hr />
-<h3 id="no-module-named-_tkinter-on-windows">"No module named '_tkinter'" on Windows<a class="headerlink" href="#no-module-named-_tkinter-on-windows" title="Permanent link">&para;</a></h3>
+<h3 id="no-module-named-_tkinter-on-windows">"No module named '_tkinter'" on Windows<a aria-label="Permanent link" class="headerlink" href="#no-module-named-_tkinter-on-windows" title="Permanent link">&para;</a></h3>
 <p>This means Tk was not included in your Python installation.</p>
 <p><strong>Fix:</strong> Download and reinstall Python from <a href="https://www.python.org/downloads/windows/">python.org</a>.
 During setup, make sure <strong>tcl/tk and IDLE</strong> is checked under Optional Features.</p>
 <hr />
-<h3 id="the-app-window-appears-behind-other-windows">The app window appears behind other windows<a class="headerlink" href="#the-app-window-appears-behind-other-windows" title="Permanent link">&para;</a></h3>
+<h3 id="the-app-window-appears-behind-other-windows">The app window appears behind other windows<a aria-label="Permanent link" class="headerlink" href="#the-app-window-appears-behind-other-windows" title="Permanent link">&para;</a></h3>
 <p>CustomTkinter calls <code>wm_attributes("-topmost", True)</code> briefly on startup to
 bring the window to the front, then drops it back to normal z-order.  If the
 window still appears behind, click the taskbar icon.</p>
 <hr />
-<h2 id="macos">macOS<a class="headerlink" href="#macos" title="Permanent link">&para;</a></h2>
-<h3 id="python-framework-warning-with-customtkinter">"Python framework" warning with CustomTkinter<a class="headerlink" href="#python-framework-warning-with-customtkinter" title="Permanent link">&para;</a></h3>
+<h2 id="macos">macOS<a aria-label="Permanent link" class="headerlink" href="#macos" title="Permanent link">&para;</a></h2>
+<h3 id="python-framework-warning-with-customtkinter">"Python framework" warning with CustomTkinter<a aria-label="Permanent link" class="headerlink" href="#python-framework-warning-with-customtkinter" title="Permanent link">&para;</a></h3>
 <p>On some macOS Python installs (especially <code>pyenv</code> or Homebrew Python), Tkinter
 may fail with:</p>
 <div class="highlight"><span class="filename">Text Only</span><pre><span></span><code>This program needs access to the screen. Please run with a Framework build
@@ -1130,12 +1276,12 @@ of python, and only when you are logged in on the main display of your Mac.
 <p><strong>Fix:</strong> Use the python.org installer or the Homebrew cask
 (<code>brew install --cask python</code>), which ships a proper macOS Framework build.</p>
 <hr />
-<h3 id="drag-and-drop-works-but-paths-contain-spaces">Drag-and-drop works but paths contain spaces<a class="headerlink" href="#drag-and-drop-works-but-paths-contain-spaces" title="Permanent link">&para;</a></h3>
+<h3 id="drag-and-drop-works-but-paths-contain-spaces">Drag-and-drop works but paths contain spaces<a aria-label="Permanent link" class="headerlink" href="#drag-and-drop-works-but-paths-contain-spaces" title="Permanent link">&para;</a></h3>
 <p>tkinterdnd2 wraps paths with spaces in braces: <code>{/path/to/my file.png}</code>.
 The app handles this automatically via the <code>_parse_drop_data</code> method.</p>
 <hr />
-<h2 id="linux">Linux<a class="headerlink" href="#linux" title="Permanent link">&para;</a></h2>
-<h3 id="tk-not-available-no-module-named-_tkinter">Tk not available — "No module named '_tkinter'"<a class="headerlink" href="#tk-not-available-no-module-named-_tkinter" title="Permanent link">&para;</a></h3>
+<h2 id="linux">Linux<a aria-label="Permanent link" class="headerlink" href="#linux" title="Permanent link">&para;</a></h2>
+<h3 id="tk-not-available-no-module-named-_tkinter">Tk not available — "No module named '_tkinter'"<a aria-label="Permanent link" class="headerlink" href="#tk-not-available-no-module-named-_tkinter" title="Permanent link">&para;</a></h3>
 <p>Most Linux distributions do not bundle Tk with the system Python.</p>
 <div class="highlight"><pre><span></span><code><span class="c1"># Debian / Ubuntu</span>
 sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> </span>python3-tk
@@ -1146,7 +1292,7 @@ sudo<span class="w"> </span>dnf<span class="w"> </span>install<span class="w"> <
 <span class="c1"># Arch</span>
 sudo<span class="w"> </span>pacman<span class="w"> </span>-S<span class="w"> </span>tk
 </code></pre></div>
-<h3 id="drag-and-drop-not-working">Drag-and-drop not working<a class="headerlink" href="#drag-and-drop-not-working" title="Permanent link">&para;</a></h3>
+<h3 id="drag-and-drop-not-working">Drag-and-drop not working<a aria-label="Permanent link" class="headerlink" href="#drag-and-drop-not-working" title="Permanent link">&para;</a></h3>
 <p>The underlying <code>tkdnd</code> Tcl extension may be missing on minimal installations
 even when <code>tkinterdnd2</code> is installed.</p>
 <div class="highlight"><pre><span></span><code><span class="c1"># Debian / Ubuntu — install the system tkdnd package</span>
@@ -1158,7 +1304,7 @@ pip<span class="w"> </span>install<span class="w"> </span>--force-reinstall<span
 <p>If <code>tk-dnd</code> is unavailable for your distribution, the app still works using
 the <strong>+</strong> buttons and menu bar. Drag-and-drop is a convenience, not a
 requirement.</p>
-<h3 id="running-headless-no-display-server">Running headless (no display server)<a class="headerlink" href="#running-headless-no-display-server" title="Permanent link">&para;</a></h3>
+<h3 id="running-headless-no-display-server">Running headless (no display server)<a aria-label="Permanent link" class="headerlink" href="#running-headless-no-display-server" title="Permanent link">&para;</a></h3>
 <p>The GUI requires a display.  For CI or server environments, use Xvfb:</p>
 <div class="highlight"><pre><span></span><code>sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> </span>xvfb<span class="w"> </span>python3-tk
 xvfb-run<span class="w"> </span>python<span class="w"> </span>-m<span class="w"> </span>vexy_lines_run
@@ -1167,8 +1313,8 @@ xvfb-run<span class="w"> </span>python<span class="w"> </span>-m<span class="w">
 Only <code>tests/test_smoke_headless.py</code> tries to open a real Tk window and will
 skip automatically if <code>$DISPLAY</code> is not set.</p>
 <hr />
-<h2 id="video-processing">Video processing<a class="headerlink" href="#video-processing" title="Permanent link">&para;</a></h2>
-<h3 id="ffmpeg-not-found">ffmpeg not found<a class="headerlink" href="#ffmpeg-not-found" title="Permanent link">&para;</a></h3>
+<h2 id="video-processing">Video processing<a aria-label="Permanent link" class="headerlink" href="#video-processing" title="Permanent link">&para;</a></h2>
+<h3 id="ffmpeg-not-found">ffmpeg not found<a aria-label="Permanent link" class="headerlink" href="#ffmpeg-not-found" title="Permanent link">&para;</a></h3>
 <p>Audio passthrough requires <code>ffmpeg</code> on your PATH.  Without it, the audio
 toggle is hidden and video exports are video-only.</p>
 <div class="highlight"><pre><span></span><code><span class="c1"># macOS</span>
@@ -1179,26 +1325,26 @@ sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> <
 
 <span class="c1"># Windows — download from https://ffmpeg.org/download.html and add to PATH</span>
 </code></pre></div>
-<h3 id="opencv-fails-to-open-a-video-file">OpenCV fails to open a video file<a class="headerlink" href="#opencv-fails-to-open-a-video-file" title="Permanent link">&para;</a></h3>
+<h3 id="opencv-fails-to-open-a-video-file">OpenCV fails to open a video file<a aria-label="Permanent link" class="headerlink" href="#opencv-fails-to-open-a-video-file" title="Permanent link">&para;</a></h3>
 <p>Some container formats require additional codec support.  Try:</p>
 <div class="highlight"><pre><span></span><code>pip<span class="w"> </span>install<span class="w"> </span>opencv-python-headless<span class="w"> </span>--upgrade
 </code></pre></div>
 <p>If OpenCV still cannot open the file, convert it first with ffmpeg:</p>
 <div class="highlight"><pre><span></span><code>ffmpeg<span class="w"> </span>-i<span class="w"> </span>input.webm<span class="w"> </span>-c:v<span class="w"> </span>libx264<span class="w"> </span>output.mp4
 </code></pre></div>
-<h3 id="no-module-named-cv2">"No module named 'cv2'"<a class="headerlink" href="#no-module-named-cv2" title="Permanent link">&para;</a></h3>
+<h3 id="no-module-named-cv2">"No module named 'cv2'"<a aria-label="Permanent link" class="headerlink" href="#no-module-named-cv2" title="Permanent link">&para;</a></h3>
 <p>OpenCV is pulled in transitively by <code>vexy-lines-apy</code>.  If it is missing from
 your environment, install it explicitly:</p>
 <div class="highlight"><pre><span></span><code>pip<span class="w"> </span>install<span class="w"> </span>opencv-python-headless
 <span class="c1"># or, with the video extra:</span>
-pip<span class="w"> </span>install<span class="w"> </span><span class="s2">&quot;vexy-lines-run[video]&quot;</span>
+pip<span class="w"> </span>install<span class="w"> </span><span class="s2">"vexy-lines-run[video]"</span>
 </code></pre></div>
 <hr />
-<h2 id="general">General<a class="headerlink" href="#general" title="Permanent link">&para;</a></h2>
-<h3 id="import-error-customtkinter-not-found">Import error: customtkinter not found<a class="headerlink" href="#import-error-customtkinter-not-found" title="Permanent link">&para;</a></h3>
+<h2 id="general">General<a aria-label="Permanent link" class="headerlink" href="#general" title="Permanent link">&para;</a></h2>
+<h3 id="import-error-customtkinter-not-found">Import error: customtkinter not found<a aria-label="Permanent link" class="headerlink" href="#import-error-customtkinter-not-found" title="Permanent link">&para;</a></h3>
 <div class="highlight"><pre><span></span><code>pip<span class="w"> </span>install<span class="w"> </span>customtkinter
 </code></pre></div>
-<h3 id="the-app-launches-but-style-transfer-does-nothing">The app launches but style transfer does nothing<a class="headerlink" href="#the-app-launches-but-style-transfer-does-nothing" title="Permanent link">&para;</a></h3>
+<h3 id="the-app-launches-but-style-transfer-does-nothing">The app launches but style transfer does nothing<a aria-label="Permanent link" class="headerlink" href="#the-app-launches-but-style-transfer-does-nothing" title="Permanent link">&para;</a></h3>
 <p>Style transfer requires the <strong>Vexy Lines desktop app</strong> running on your machine.
 The GUI connects to it via a local MCP server on <code>localhost:47384</code>.</p>
 <ol>
@@ -1209,9 +1355,9 @@ The GUI connects to it via a local MCP server on <code>localhost:47384</code>.</
 <p>Check the log output (<code>--log-level DEBUG</code> is not a flag; use the
 <code>loguru</code> environment variable <code>LOGURU_LEVEL=DEBUG python -m vexy_lines_run</code>)
 for connection errors.</p>
-<h3 id="mcp-error-connection-refused">"MCP error: Connection refused"<a class="headerlink" href="#mcp-error-connection-refused" title="Permanent link">&para;</a></h3>
+<h3 id="mcp-error-connection-refused">"MCP error: Connection refused"<a aria-label="Permanent link" class="headerlink" href="#mcp-error-connection-refused" title="Permanent link">&para;</a></h3>
 <p>Same as above: the Vexy Lines app is not running or has not finished starting.</p>
-<h3 id="reinstalling-from-scratch">Reinstalling from scratch<a class="headerlink" href="#reinstalling-from-scratch" title="Permanent link">&para;</a></h3>
+<h3 id="reinstalling-from-scratch">Reinstalling from scratch<a aria-label="Permanent link" class="headerlink" href="#reinstalling-from-scratch" title="Permanent link">&para;</a></h3>
 <div class="highlight"><pre><span></span><code>pip<span class="w"> </span>uninstall<span class="w"> </span>vexy-lines-run<span class="w"> </span>vexy-lines-apy<span class="w"> </span>vexy-lines-py<span class="w"> </span>-y
 pip<span class="w"> </span>install<span class="w"> </span>vexy-lines-run
 </code></pre></div>
@@ -1227,6 +1373,17 @@ uv<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </s
 
 
 
+  <nav class="md-tags" >
+    
+      
+      
+      
+      
+        <a href="../topics/#tag:user-manual" class="md-tag md-tag-icon">User manual</a>
+      
+    
+  </nav>
+
 
 
 
@@ -1238,27 +1395,39 @@ uv<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </s
           
 <script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
         </div>
-        
+          <div class="md-top" data-md-component="top" hidden>
+  <div class="md-top__center">
+    <button type="button" class="md-top__button md-top__button--main" data-md-action="top">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+      <span>Back to top</span>
+    </button>
+    
+      
+      
+      <label class="md-top__button md-top__side md-top__side--nav" for="__drawer" >
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-panel-left" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M9 3v18"/></svg>
+      </label>
+    
+    
+      
+      
+      <label class="md-top__button md-top__side md-top__side--toc" for="__toc" >
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-panel-right" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M15 3v18"/></svg>
+      </label>
+    
+  </div>
+</div>
       </main>
       
+  
         <footer class="md-footer">
   
-  <div class="md-footer-meta md-typeset">
-    <div class="md-footer-meta__inner md-grid">
-      <div class="md-copyright">
   
-  
-    Made with
-    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
-      Material for MkDocs
-    </a>
-  
-</div>
-      
-    </div>
-  </div>
 </footer>
       
+  <vexy-footer mode="dark"></vexy-footer>
+
     </div>
     <div class="md-dialog" data-md-component="dialog">
       <div class="md-dialog__inner md-typeset"></div>
@@ -1268,11 +1437,15 @@ uv<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </s
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["content.code.copy", "navigation.sections"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "code": null, "features": ["navigation.path", "toc.follow", "content.code.copy", "navigation.sections"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "code.collapse": "Collapse", "code.download": "Download", "code.expand": "Expand remaining # lines", "code.select": "Toggle line selection", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+  
+      <script src="../assets/javascripts/bundle.fc193f93.min.js"></script>
       
     
+  <script src="../assets/fly/fly-bridge.js?v=86c9984233"></script>
+  <script type="module" src="../assets/fly/fly.js?v=f51ac22526"></script>
+
   </body>
 </html>

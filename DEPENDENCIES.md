@@ -18,3 +18,7 @@ The `vexy-lines-run` package is the GUI desktop application layer. It relies on 
 - **CTkToolTip**: Provides tooltips for GUI elements.
 - **show-in-file-manager**: Used to easily open export directories or files natively in Finder/Explorer after export.
 - **loguru**: Used for structured and easy-to-read application logging.
+
+### Documentation
+
+`build.sh --docs` uses uvx to install ProperDocs and fly-january 0.1.1 for the documentation site. The theme supplies the Vexy menu and footer.
