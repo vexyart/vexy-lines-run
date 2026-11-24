@@ -6,6 +6,7 @@ this_file: CHANGELOG.md
 
 ## Unreleased
 
+- Documentation builds use fly-january 0.3.0 or later.
 - Site now uses the fly-january 0.2.1 theme (chrome: vexy)
 - **Release setup:** On PyPI, the owner must configure or confirm a GitHub trusted publisher for project `vexy-lines-run`, repository `vexyart/vexy-lines-run`, workflow `release.yml` and environment `pypi`. The local script dispatches that workflow (`e1d2a5c`).
 - Images shows a drop hint and an **Add Images…** button (501 item 1, `TestEmptyListPlaceholders`, `TestButtonLabels`).
