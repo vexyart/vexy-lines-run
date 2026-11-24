@@ -1,64 +1,23 @@
-# PLAN.md
+---
+this_file: PLAN.md
+---
 
-## vexy-lines-run (GUI Desktop App)
+# Remaining work
 
-This document contains future goals and plans for the `vexy-lines-run` GUI package.
+- **Preserve every path in mixed multi-file drops.** In Images, drop `a.png {file with spaces.jpg}`. The parser currently keeps only the second path. Check both paths and their order in Images and Lines, then export the two images with one style and check both outputs.
 
-### Target Architecture
+- **Verify tooltip coverage on interactive controls.** Use `vexy-lines-utils/_private/gui/ctkdemo.py` as the reference and check the installed app, including the frame entries, range slider and style controls. Existing tests check tooltip strings on selected buttons.
 
-```mermaid
-graph TD
-    subgraph "vexy-lines-run (GUI App)"
-        App[App - CustomTkinter]
-        UI[UI Components - CTkRangeSlider, etc.]
-        Proc[processing.py - Export Pipeline]
-    end
+- **Verify preview fitting on selection and window resize.** Load portrait and landscape examples in Lines, Images, Video, Style and End Style. Shrink and enlarge the window. Each preview should preserve its aspect ratio and fill the available box without overflow.
 
-    subgraph "vexy-lines-apy (Bindings & Style)"
-        Style[Style Engine - extract/apply/interpolate]
-        MCP[MCP Client - JSON-RPC 2.0]
-    end
+- **Remember the export location across restarts.** Export to a folder other than the input folder, restart and reopen the export dialog. It should offer the last export directory.
 
-    subgraph "vexy-lines-py (Core Parser)"
-        Parser[LinesDocument Parser]
-        Models[Data Models - Group, Layer, Fill]
-    end
+- **Add recent files to the File menu.** Open a file from the recent list and check that it loads in the appropriate tab.
 
-    subgraph "External"
-        VexyLinesApp[Vexy Lines macOS App]
-        Files[.lines Files]
-    end
+- **Add a light/dark appearance toggle.** Switch the running GUI between light and dark and check the input and export controls in both modes.
 
-    App --> UI
-    App --> Proc
-    Proc --> Style
-    Proc --> MCP
-    Style --> Parser
-    MCP -.-> |JSON-RPC| VexyLinesApp
-    Parser --> Files
-```
+- **Add an “Open in Vexy Lines” button on macOS.** Select a `.lines` file and check that the button opens it in the desktop app.
 
-`vexy-lines-run` is a pure GUI layer built with CustomTkinter.
-- Handles layout, event handlers, and app lifecycle
-- Starts background threads and marshals callbacks onto the UI thread
-- Delegates all core logic and file processing to `vexy-lines-apy`'s export pipeline
+- **Add undo and redo for parameter changes.** Change a parameter, undo it and redo it. Check the value after each step.
 
-### Near-term Goals
-
-- **Drag and Drop**: Add drag-and-drop support for `.lines` files and images using `tkinterdnd2` (already a dependency).
-- **Recent Files**: Add a recent files list in the File menu.
-- **Export Progress**: Add an export progress indicator (progress bar or spinner during render).
-- **Preview Thumbnail**: Add a preview thumbnail before exporting.
-- **Theme Toggle**: Add dark mode / theme toggle natively via CustomTkinter.
-- **Open in App**: Add an "Open in Vexy Lines" button to open the current `.lines` file in the main Vexy Lines macOS app.
-
-### Long-term Goals
-
-- **Batch Mode**: Enable dragging multiple images to apply the same style to all at once.
-- **Undo/Redo**: Add undo/redo support for parameter changes within the UI.
-- **Preset Styles Library**: Allow users to save and load favorite style configurations directly in the GUI.
-
-### Known Bugs to Fix
-
-- **Frame-range Off-by-one**: The UI is 1-based but underlying APIs may be 0-based. This needs to be verified and an explicit conversion added.
-- **Location Persistence**: The `Location...` menu item doesn't persist the selected export location across app restarts.
+- **Save and reload favorite style presets.** Save a style configuration, change it and reload the preset. Check that the saved settings return.

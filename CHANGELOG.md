@@ -1,8 +1,24 @@
+---
+this_file: CHANGELOG.md
+---
+
 # CHANGELOG.md
 
 ## Unreleased
 
 - Site now uses the fly-january 0.2.1 theme (chrome: vexy)
+- **Release setup:** On PyPI, the owner must configure or confirm a GitHub trusted publisher for project `vexy-lines-run`, repository `vexyart/vexy-lines-run`, workflow `release.yml` and environment `pypi`. The local script dispatches that workflow (`e1d2a5c`).
+- Images shows a drop hint and an **Add Images…** button (501 item 1, `TestEmptyListPlaceholders`, `TestButtonLabels`).
+- Lines names Vexy Lines documents in its drop hint and offers **Add Lines…** (501 item 2, `3889c17`, `TestButtonLabels`).
+- Style and End Style show the Vexy Lines document hint and **Open Lines…** (501 item 3, `App._style_preview_hint`, `TestButtonLabels`).
+- Video offers **Open Video…** and starts with a blank path label (501 item 4, `_build_video_tab` and `TestButtonLabels`).
+- The export row shows progress during export, using the available width, and hides the bar when idle (501 item 6, `TestExportUiStateHelpers` and `TestProgressBarVisibility`).
+- The idle **Export** button is green (501 item 7, `TestExportButtonColors`).
+- During export the button changes to a red **Stop ■** and signals cancellation (501 item 8, `TestExportUiStateHelpers` and `test_abort_event_stops_processing`).
+- **Export → Stop** calls the same cancellation handler (501 item 9, `TestMenuItems` and `TestMenuCommands`).
+- Input previews appear before export (`TestListRenderingAndPreviews` and the Lines and Images screenshots in `src_docs/images/`).
+- The GUI passes multiple image paths and one selected style in a single export request (two-image drop and request dispatch checked without a display).
+- Video export converts both inclusive frame endpoints to zero-based indices. UI frames 5–12 produce request indices 4–11 (`test_run_export_converts_ui_video_range_to_zero_based_export_request`, `0a863ee`).
 
 ## 2026-09-25 — Docs Line Edit
 
