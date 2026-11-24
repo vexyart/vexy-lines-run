@@ -105,7 +105,7 @@ The GUI never deletes job folders automatically. Use the CLI with `--force` to s
 
 [Read the docs](https://vexy.dev/vexy-lines-run/) for the complete GUI guide, API reference, and more examples.
 
-To rebuild the site locally, run `bash build.sh --docs --strict` with uv installed. The script reads `mkdocs.yml`, uses fly-january 0.3.0 or later with the Vexy menu and footer, and writes the result to `docs/`.
+To rebuild the site locally, run `bash build.sh --docs --strict` with uv installed. The script reads `mkdocs.yml`, uses fly-january 0.4.0 or later (remote theme assets) with the Vexy menu and footer, and writes the result to `docs/`.
 
 ## License
 

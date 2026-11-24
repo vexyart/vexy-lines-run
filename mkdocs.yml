@@ -3,7 +3,7 @@ site_name: "vexy-lines-run"
 site_description: "Desktop GUI for Vexy Lines style transfer"
 site_url: https://vexy.dev/vexy-lines-run/
 theme:
-  name: fly-january
+  name: fly-january-remote
   custom_dir: overrides
   features:
     - navigation.path
