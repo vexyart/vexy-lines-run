@@ -21,4 +21,4 @@ The `vexy-lines-run` package is the GUI desktop application layer. It relies on 
 
 ### Documentation
 
-`build.sh --docs` uses uvx to install ProperDocs and fly-january 0.1.1 for the documentation site. The theme supplies the Vexy menu and footer.
+`build.sh --docs` uses uvx to install ProperDocs and fly-january 0.2.1 for the documentation site. The theme supplies the Vexy menu and footer.
