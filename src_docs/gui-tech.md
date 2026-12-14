@@ -111,16 +111,19 @@ Menu items call the same methods as their button counterparts. The menu helper m
 A three-tab `CTkTabview` switching between input modes:
 
 #### Lines tab
+
 - **List frame**: `CTkScrollableFrame` containing `CTkLabel` widgets for each .lines file. Click to select (highlighted in blue).
 - **Preview label**: Shows selected file's embedded preview image via `CTkLabel` with `CTkImage`.
 - **Controls**: +, −, ✕ buttons.
 
 #### Images tab
+
 - **List frame**: Same structure as Lines tab, but for image files.
 - **Preview label**: Shows selected image thumbnail.
 - **Controls**: +, −, ✕ buttons.
 
 #### Video tab
+
 - **Previews**: Two side-by-side `CTkLabel` widgets showing first and last frames of the selected range.
 - **Range controls**: `CTkEntry` for start frame, `CTkRangeSlider` (custom widget), frame count label, `CTkEntry` for end frame. All on a single row.
 - **Path controls**: + button, path label (truncated), ✕ button.
@@ -184,13 +187,13 @@ Because these are read once at thread start and the UI is disabled during export
 
 ### Color scheme
 
-| Element | Color | Notes |
-|---------|-------|-------|
-| Window background | Inherited from CTk dark theme | Dark slate |
-| Root frame | `fg_color="transparent"` | Inherits parent |
-| Placeholder images | `#1d1f22` | Dark grey, created by `create_placeholder_image()` |
-| Export button resting | `#D32F2F` fg, `#B71C1C` hover | Red theme |
-| Selected file row | Blue highlight | Via CTkLabel configuration |
+| Element               | Color                         | Notes                                              |
+| --------------------- | ----------------------------- | -------------------------------------------------- |
+| Window background     | Inherited from CTk dark theme | Dark slate                                         |
+| Root frame            | `fg_color="transparent"`      | Inherits parent                                    |
+| Placeholder images    | `#1d1f22`                     | Dark grey, created by `create_placeholder_image()` |
+| Export button resting | `#D32F2F` fg, `#B71C1C` hover | Red theme                                          |
+| Selected file row     | Blue highlight                | Via CTkLabel configuration                         |
 
 ### Layout grid
 
@@ -234,15 +237,16 @@ Supports two-way binding with `tk.IntVar` or `tk.DoubleVar` via the `variables` 
 When tkinterdnd2 is available, `_register_drop_targets()` registers multiple widgets per tab as drop targets:
 
 1. The tab frame itself
-2. The list frame (scrollable frame + its internal `_scrollable_frame`)
-3. The preview label
-4. For video: both preview labels and the path label
+1. The list frame (scrollable frame + its internal `_scrollable_frame`)
+1. The preview label
+1. For video: both preview labels and the path label
 
 Each target gets `drop_target_register(DND_FILES)` and a `<<Drop>>` event binding to a handler (`_on_lines_drop`, `_on_images_drop`, `_on_video_drop`).
 
 ### Path parsing
 
 Drop data from tkinterdnd2 can arrive in two formats:
+
 - Brace-enclosed: `{/path/to/my file.png}` (paths with spaces)
 - Space-separated: `/path/one.png /path/two.png`
 
@@ -285,13 +289,14 @@ Same per-frame loop but writes individual image files (`frame_000001.svg`, `fram
 Two backends, tried in order:
 
 1. **svglab**: Parses SVG, sets width/height, calls `render()`. Handles mm-unit dimensions natively.
-2. **resvg-py** (fallback): Patches mm dimensions to px in the SVG string, writes to a temp file, calls `svg_to_bytes()`. Decodes PNG bytes with Pillow.
+1. **resvg-py** (fallback): Patches mm dimensions to px in the SVG string, writes to a temp file, calls `svg_to_bytes()`. Decodes PNG bytes with Pillow.
 
 Both backends resize the result to the target dimensions with Lanczos resampling if needed.
 
 ### Audio merge
 
 Audio passthrough uses ffmpeg as a subprocess:
+
 ```
 ffmpeg -y -i video_only.mp4 -i original.mp4 -c:v copy -c:a aac -map 0:v:0 -map 1:a:0 -shortest merged.mp4
 ```
@@ -303,20 +308,23 @@ Audio detection uses ffprobe to check for audio streams in the source video. If 
 ### Tab switching (`_on_inputs_tab_changed`)
 
 When switching between input tabs:
+
 1. Update audio toggle visibility (only shown on Video tab with MP4 format and full range)
-2. Update styles panel state (disabled on Lines tab, enabled on Images/Video)
+1. Update styles panel state (disabled on Lines tab, enabled on Images/Video)
 
 Note: The format dropdown does **not** filter its options per tab. All five formats (SVG, PNG, JPG, MP4, LINES) are always available.
 
 ### Format changes (`_on_format_change`)
 
 When the export format changes:
+
 1. Update size dropdown: vector formats (SVG, LINES) disable it and show "—"; raster formats (PNG, JPG, MP4) enable it with 1x–4x options
-2. Update audio toggle visibility
+1. Update audio toggle visibility
 
 ### Audio toggle visibility (`_update_audio_toggle_visibility`)
 
 The audio switch is shown only when ALL conditions are true:
+
 - Video tab is active
 - A video is loaded with frames > 0
 - The video has an audio track
@@ -330,8 +338,8 @@ The visibility check runs on a 300ms polling timer (`_poll_active_tab`) in addit
 ### Resize handling
 
 1. `<Configure>` event fires on any window resize
-2. A debounced handler (`_on_resize`) schedules `_resize_refresh()` after 70ms, cancelling any pending refresh
-3. `_resize_refresh()` updates:
+1. A debounced handler (`_on_resize`) schedules `_resize_refresh()` after 70ms, cancelling any pending refresh
+1. `_resize_refresh()` updates:
    - Image list layout (repacks rows with new widths)
    - Lines list layout (same)
    - Path label truncation (re-calculates character limits based on widget pixel width)
@@ -342,6 +350,7 @@ The visibility check runs on a 300ms polling timer (`_poll_active_tab`) in addit
 Two truncation functions:
 
 **`truncate_start(text, max_chars)`**: trims leading characters:
+
 ```python
 def truncate_start(text: str, max_chars: int = 20) -> str:
     if len(text) <= max_chars:
@@ -350,6 +359,7 @@ def truncate_start(text: str, max_chars: int = 20) -> str:
 ```
 
 **`truncate_middle(text, max_width)`**: replaces the middle with "⋮":
+
 ```python
 def truncate_middle(text: str, max_width: int) -> str:
     if len(text) <= max_width:
@@ -366,48 +376,49 @@ Font metrics are computed at init time using `tkfont.nametofont()` on the defaul
 
 ### Internal state variables
 
-| Variable | Type | Description |
-|----------|------|-------------|
-| `_style_paths` | `dict[str, str \| None]` | Maps `"start"`/`"end"` to file paths |
-| `_style_labels` | `dict[str, CTkLabel]` | Path display labels per style slot |
-| `_style_previews` | `dict[str, CTkLabel]` | Preview image labels per style slot |
-| `_style_default_text` | `dict[str, str]` | Placeholder text: `{"start": "Style", "end": "End Style"}` |
-| `_image_paths` | `list[str]` | Image file paths |
-| `_image_rows` | `list[CTkLabel]` | Row widgets in the image list |
-| `_selected_image_index` | `int \| None` | Currently selected image index |
-| `_lines_paths` | `list[str]` | Lines file paths |
-| `_lines_rows` | `list[CTkLabel]` | Row widgets in the lines list |
-| `_selected_lines_index` | `int \| None` | Currently selected lines index |
-| `_video_path` | `str` | Current video file path (empty string if none) |
-| `_video_total_frames` | `int` | Total frame count of loaded video |
-| `_video_has_audio` | `bool` | Whether the loaded video has an audio stream |
-| `_video_range` | `tuple[int, int]` | Selected frame range (1-indexed, inclusive) |
-| `_syncing_video_controls` | `bool` | Guard flag to prevent update loops |
-| `_output_path` | `str` | Last selected output path |
+| Variable                  | Type                     | Description                                                |
+| ------------------------- | ------------------------ | ---------------------------------------------------------- |
+| `_style_paths`            | `dict[str, str \| None]` | Maps `"start"`/`"end"` to file paths                       |
+| `_style_labels`           | `dict[str, CTkLabel]`    | Path display labels per style slot                         |
+| `_style_previews`         | `dict[str, CTkLabel]`    | Preview image labels per style slot                        |
+| `_style_default_text`     | `dict[str, str]`         | Placeholder text: `{"start": "Style", "end": "End Style"}` |
+| `_image_paths`            | `list[str]`              | Image file paths                                           |
+| `_image_rows`             | `list[CTkLabel]`         | Row widgets in the image list                              |
+| `_selected_image_index`   | `int \| None`            | Currently selected image index                             |
+| `_lines_paths`            | `list[str]`              | Lines file paths                                           |
+| `_lines_rows`             | `list[CTkLabel]`         | Row widgets in the lines list                              |
+| `_selected_lines_index`   | `int \| None`            | Currently selected lines index                             |
+| `_video_path`             | `str`                    | Current video file path (empty string if none)             |
+| `_video_total_frames`     | `int`                    | Total frame count of loaded video                          |
+| `_video_has_audio`        | `bool`                   | Whether the loaded video has an audio stream               |
+| `_video_range`            | `tuple[int, int]`        | Selected frame range (1-indexed, inclusive)                |
+| `_syncing_video_controls` | `bool`                   | Guard flag to prevent update loops                         |
+| `_output_path`            | `str`                    | Last selected output path                                  |
 
 ### Tkinter variables
 
-| Variable | Type | Description |
-|----------|------|-------------|
-| `format_var` | `tk.StringVar` | Current export format, initial value `"SVG"` |
-| `size_var` | `tk.StringVar` | Current size multiplier, initial value `"—"` |
-| `audio_var` | `tk.BooleanVar` | Include audio, initial value `True` |
+| Variable     | Type            | Description                                  |
+| ------------ | --------------- | -------------------------------------------- |
+| `format_var` | `tk.StringVar`  | Current export format, initial value `"SVG"` |
+| `size_var`   | `tk.StringVar`  | Current size multiplier, initial value `"—"` |
+| `audio_var`  | `tk.BooleanVar` | Include audio, initial value `True`          |
 
 ## Window lifecycle
 
 ### Initialization
 
 `App.__init__()` calls, in order:
+
 1. `super().__init__()`: creates the Tk window
-2. TkinterDnD initialization (if available)
-3. Window configuration: title, geometry (900x700), minsize (960x480)
-4. State variable initialization
-5. Font metrics setup for truncation
-6. `_build_layout()`: constructs all widgets
-7. `_register_drop_targets()`: sets up drag-and-drop
-8. Initial state updates (size dropdown, audio toggle, styles panel)
-9. `<Configure>` event binding for resize handling
-10. Raise to front: `lift()`, `attributes("-topmost", True)`, then after 200ms set `-topmost` back to `False`
+1. TkinterDnD initialization (if available)
+1. Window configuration: title, geometry (900x700), minsize (960x480)
+1. State variable initialization
+1. Font metrics setup for truncation
+1. `_build_layout()`: constructs all widgets
+1. `_register_drop_targets()`: sets up drag-and-drop
+1. Initial state updates (size dropdown, audio toggle, styles panel)
+1. `<Configure>` event binding for resize handling
+1. Raise to front: `lift()`, `attributes("-topmost", True)`, then after 200ms set `-topmost` back to `False`
 
 ### Launch
 
@@ -416,6 +427,7 @@ Font metrics are computed at init time using `tkfont.nametofont()` on the defaul
 ## Key method architecture
 
 ### Layout builders
+
 - `_build_layout()`: top-level structure (root frame, grid)
 - `_build_menu_bar()`: menu construction with CTkMenuBar
 - `_build_inputs_panel()`: tabview with three tabs
@@ -427,6 +439,7 @@ Font metrics are computed at init time using `tkfont.nametofont()` on the defaul
 - `_build_outputs_section()`: export controls bar
 
 ### Export flow
+
 - `_do_export()`: file dialog, gather state, spawn thread
 - `_run_export()`: background thread entry point
 - `_update_progress()`: update button text with percentage (main thread)
@@ -434,12 +447,14 @@ Font metrics are computed at init time using `tkfont.nametofont()` on the defaul
 - `_export_error()`: re-enable button, show error dialog (main thread)
 
 ### Video range management
+
 - `_set_video_range()`: validates and sets range, updates slider/entries/previews
 - `_on_video_slider_change()`: handles slider input, converts normalised values to frame numbers
 - `_on_video_entries_submit()`: handles text entry input (Return key or focus-out)
 - `_syncing_video_controls`: flag to prevent circular updates between slider and entries
 
 ### Image management
+
 - `_set_label_image()`: fits and sets a PIL image on a CTkLabel
 - `fit_image_to_box()`: aspect-ratio-preserving scale onto a dark canvas
 - `_redraw_*_preview()`: refresh specific preview widgets after selection or resize
@@ -458,26 +473,26 @@ LINES_EXTENSIONS = {".lines"}
 
 ### Required (installed with the package)
 
-| Package | Purpose |
-|---------|---------|
-| `customtkinter` | Modern tkinter wrapper with dark mode |
+| Package          | Purpose                                         |
+| ---------------- | ----------------------------------------------- |
+| `customtkinter`  | Modern tkinter wrapper with dark mode           |
 | `CTkMenuBarPlus` | Enhanced menu bar with cascading dropdown menus |
-| `Pillow` (PIL) | Image loading, thumbnails, format conversion |
-| `loguru` | Debug logging |
-| `vexy-lines-apy` | MCP client and style engine bindings |
+| `Pillow` (PIL)   | Image loading, thumbnails, format conversion    |
+| `loguru`         | Debug logging                                   |
+| `vexy-lines-apy` | MCP client and style engine bindings            |
 
 ### Required for video processing
 
-| Package | Purpose |
-|---------|---------|
-| `opencv-python-headless` (cv2) | Video frame reading and writing |
-| `svglab` or `resvg-py` | SVG-to-raster conversion |
-| `numpy` | Array conversion between PIL and OpenCV |
+| Package                        | Purpose                                 |
+| ------------------------------ | --------------------------------------- |
+| `opencv-python-headless` (cv2) | Video frame reading and writing         |
+| `svglab` or `resvg-py`         | SVG-to-raster conversion                |
+| `numpy`                        | Array conversion between PIL and OpenCV |
 
 ### Optional
 
-| Package | Purpose |
-|---------|---------|
-| `tkinterdnd2` | Drag-and-drop support. Falls back gracefully if missing. |
-| `ffmpeg` (system binary) | Audio track merging for MP4 output |
-| `ffprobe` (system binary) | Audio stream detection in source videos |
+| Package                   | Purpose                                                  |
+| ------------------------- | -------------------------------------------------------- |
+| `tkinterdnd2`             | Drag-and-drop support. Falls back gracefully if missing. |
+| `ffmpeg` (system binary)  | Audio track merging for MP4 output                       |
+| `ffprobe` (system binary) | Audio stream detection in source videos                  |

@@ -1,4 +1,3 @@
-
 [Vexy Lines for Mac & Windows](https://vexy.art/lines/) | [Download](https://www.vexy.art/lines/#buy) | [Buy](https://www.vexy.art/lines/#buy) | **Batch GUI** | [CLI/MCP](https://vexy.dev/vexy-lines-cli/) | [API](https://vexy.dev/vexy-lines-apy/) | [.lines format](https://vexy.dev/vexy-lines-py/)
 
 # vexy-lines-run
@@ -39,11 +38,11 @@ launch()
 
 ## Three tabs, one workflow
 
-| Tab | Input | What happens |
-|-----|-------|-------------|
-| **Lines** | `.lines` files | Extract embedded previews as PNG/JPG, copy files as LINES |
-| **Images** | PNG, JPG, WEBP, BMP, TIFF, GIF | Apply vector fill patterns through the MCP engine |
-| **Video** | MP4, MOV, MKV, AVI, WEBM | Style transfer frame-by-frame with optional audio passthrough |
+| Tab        | Input                          | What happens                                                  |
+| ---------- | ------------------------------ | ------------------------------------------------------------- |
+| **Lines**  | `.lines` files                 | Extract embedded previews as PNG/JPG, copy files as LINES     |
+| **Images** | PNG, JPG, WEBP, BMP, TIFF, GIF | Apply vector fill patterns through the MCP engine             |
+| **Video**  | MP4, MOV, MKV, AVI, WEBM       | Style transfer frame-by-frame with optional audio passthrough |
 
 Pick a primary style from any `.lines` file. Optionally pick an end style: the app interpolates between the two across the input sequence.
 

@@ -51,26 +51,26 @@ The base install includes all functionality (video processing, drag-and-drop, an
 
 These install automatically with the package:
 
-| Package | Purpose |
-|---------|---------|
-| `vexy-lines-apy` | MCP client and style engine bindings |
-| `vexy-lines-py` | `.lines` file parser (transitive, via vexy-lines-apy) |
-| `customtkinter` | Modern Tk widgets with dark mode |
-| `CTkMenuBarPlus` | Enhanced menu bar with cascading dropdown menus |
-| `Pillow` | Image loading, thumbnails, format conversion |
-| `loguru` | Debug logging (not shown to users) |
-| `tkinterdnd2` | Drag-and-drop file support |
-| `opencv-python-headless` | Video frame reading and writing |
-| `svglab` or `resvg-py` | SVG-to-raster conversion for video/image export |
+| Package                  | Purpose                                               |
+| ------------------------ | ----------------------------------------------------- |
+| `vexy-lines-apy`         | MCP client and style engine bindings                  |
+| `vexy-lines-py`          | `.lines` file parser (transitive, via vexy-lines-apy) |
+| `customtkinter`          | Modern Tk widgets with dark mode                      |
+| `CTkMenuBarPlus`         | Enhanced menu bar with cascading dropdown menus       |
+| `Pillow`                 | Image loading, thumbnails, format conversion          |
+| `loguru`                 | Debug logging (not shown to users)                    |
+| `tkinterdnd2`            | Drag-and-drop file support                            |
+| `opencv-python-headless` | Video frame reading and writing                       |
+| `svglab` or `resvg-py`   | SVG-to-raster conversion for video/image export       |
 
 ## System dependencies for video
 
 Video processing also depends on system binaries (not Python packages):
 
-| Binary | Required for | How to install |
-|--------|-------------|----------------|
-| `ffmpeg` | Audio merging in MP4 exports | `brew install ffmpeg` (macOS), `apt install ffmpeg` (Debian/Ubuntu), [ffmpeg.org](https://ffmpeg.org/download.html) (Windows) |
-| `ffprobe` | Audio stream detection | Ships with ffmpeg |
+| Binary    | Required for                 | How to install                                                                                                                |
+| --------- | ---------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| `ffmpeg`  | Audio merging in MP4 exports | `brew install ffmpeg` (macOS), `apt install ffmpeg` (Debian/Ubuntu), [ffmpeg.org](https://ffmpeg.org/download.html) (Windows) |
+| `ffprobe` | Audio stream detection       | Ships with ffmpeg                                                                                                             |
 
 Without ffmpeg, video export still works, but without audio passthrough.
 

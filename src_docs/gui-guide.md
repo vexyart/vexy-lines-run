@@ -26,14 +26,14 @@ The window title reads "Style with Vexy Lines". Default size is 900x700, minimum
 
 Six menus sit at the top: **File**, **Lines**, **Image**, **Video**, **Style**, **Export**.
 
-| Menu | Key items |
-|------|-----------|
-| **File** | Add Lines, Export, Quit |
-| **Lines** | Add, Remove Selected, Remove All Lines, AI Rename Layers & Fills…, AI Rename Settings… |
-| **Image** | Add Images, Remove Selected, Remove All Images |
-| **Video** | Add Video, Reset Range, Remove Video |
-| **Style** | Open Style, Open End Style, Reset Styles |
-| **Export** | Export, Location, Format submenu, Size submenu, Audio submenu |
+| Menu       | Key items                                                                              |
+| ---------- | -------------------------------------------------------------------------------------- |
+| **File**   | Add Lines, Export, Quit                                                                |
+| **Lines**  | Add, Remove Selected, Remove All Lines, AI Rename Layers & Fills…, AI Rename Settings… |
+| **Image**  | Add Images, Remove Selected, Remove All Images                                         |
+| **Video**  | Add Video, Reset Range, Remove Video                                                   |
+| **Style**  | Open Style, Open End Style, Reset Styles                                               |
+| **Export** | Export, Location, Format submenu, Size submenu, Audio submenu                          |
 
 The menu bar mirrors the buttons in the GUI, so you can use menus or buttons interchangeably.
 
@@ -47,19 +47,19 @@ The left half is a scrollable file list. Click a filename to select it (highligh
 
 **Buttons along the bottom:**
 
-| Button | What it does |
-|--------|-------------|
-| **+** | Opens a file dialog filtered to `*.lines` |
-| **−** | Removes the selected file from the list |
-| **✕** | Clears the entire list |
+| Button | What it does                              |
+| ------ | ----------------------------------------- |
+| **+**  | Opens a file dialog filtered to `*.lines` |
+| **−**  | Removes the selected file from the list   |
+| **✕**  | Clears the entire list                    |
 
 **What happens on export:**
 
-| Condition | Behavior |
-|-----------|----------|
-| Format = LINES | Plain file copy: no MCP, no rendering |
-| Format = PNG or JPG | Extracts the embedded preview image from each file |
-| Format = SVG | Not supported in Lines mode. Use Images mode with a style instead |
+| Condition           | Behavior                                                          |
+| ------------------- | ----------------------------------------------------------------- |
+| Format = LINES      | Plain file copy: no MCP, no rendering                             |
+| Format = PNG or JPG | Extracts the embedded preview image from each file                |
+| Format = SVG        | Not supported in Lines mode. Use Images mode with a style instead |
 
 When no files are loaded, the list area shows a dark placeholder.
 
@@ -72,10 +72,10 @@ Add at least one `.lines` file in the Lines tab first. The command operates on t
 **The flow:**
 
 1. A confirmation dialog explains that it will render each of the *N* fills one by one in Vexy Lines, ask a vision model to describe each, and write a renamed copy, and that it needs the Vexy Lines app plus an LLM endpoint and can take a while.
-2. After you confirm, a Save dialog asks where to write the renamed `.lines` (defaults to `<stem>-renamed.lines` beside the input).
-3. The work runs on a background thread. Progress shows in the window title bar (e.g. *"Vexy Lines Run — Describing fill 3/53"*).
-4. On success, a dialog reports how many fills and layers were renamed, and the saved file is revealed in your file manager.
-5. On error, an error dialog explains what went wrong.
+1. After you confirm, a Save dialog asks where to write the renamed `.lines` (defaults to `<stem>-renamed.lines` beside the input).
+1. The work runs on a background thread. Progress shows in the window title bar (e.g. *"Vexy Lines Run — Describing fill 3/53"*).
+1. On success, a dialog reports how many fills and layers were renamed, and the saved file is revealed in your file manager.
+1. On error, an error dialog explains what went wrong.
 
 **Configuring the model: Lines ▸ AI Rename Settings…**
 
@@ -124,15 +124,15 @@ Supported video formats: MP4, MOV, MKV, AVI, WEBM.
 
 Two preview panes sit side by side: the first and last frames of your selected range. Below them:
 
-| Control | What it does |
-|---------|-------------|
-| **Start entry** | Type an exact start frame number (1-indexed) |
-| **Range slider** | Drag the two handles to set start and end frames |
-| **Frame count** | Shows how many frames are in the selected range (e.g. "5 frames") |
-| **End entry** | Type an exact end frame number |
-| **+** | Opens a file dialog for video files |
-| **Path label** | Shows the loaded video's path (truncated to fit) |
-| **✕** | Removes the loaded video |
+| Control          | What it does                                                      |
+| ---------------- | ----------------------------------------------------------------- |
+| **Start entry**  | Type an exact start frame number (1-indexed)                      |
+| **Range slider** | Drag the two handles to set start and end frames                  |
+| **Frame count**  | Shows how many frames are in the selected range (e.g. "5 frames") |
+| **End entry**    | Type an exact end frame number                                    |
+| **+**            | Opens a file dialog for video files                               |
+| **Path label**   | Shows the loaded video's path (truncated to fit)                  |
+| **✕**            | Removes the loaded video                                          |
 
 The range slider and text entries stay in sync: change one, the other updates. Press Enter or click away from a text entry to apply the value. Values are clamped to valid bounds (1 to total frames). The previews update when the range changes, extracting the actual frames via OpenCV.
 
@@ -141,22 +141,22 @@ The range slider and text entries stay in sync: change one, the other updates. P
 The video pipeline works like this:
 
 1. **Load**: Open a video file. The app probes it with OpenCV to get resolution, frame rate, frame count, and audio presence.
-2. **Select range**: Use the slider or entry fields to pick which frames to process. The previews update to show the first and last frames of your selection.
-3. **Choose a style**: Load a `.lines` file in the Style panel. The style's fill structure will be applied to every frame.
-4. **Pick output format**:
+1. **Select range**: Use the slider or entry fields to pick which frames to process. The previews update to show the first and last frames of your selection.
+1. **Choose a style**: Load a `.lines` file in the Style panel. The style's fill structure will be applied to every frame.
+1. **Pick output format**:
    - **MP4**: re-encodes the styled frames back into a video file
    - **PNG** or **JPG**: saves each styled frame as a separate image file (`frame_000001.png`, etc.)
-5. **Export**: The app extracts each frame, saves it as a temporary PNG, sends it to the Vexy Lines engine via MCP for style transfer, rasterises the resulting SVG, and writes the output. For MP4, frames go through OpenCV's VideoWriter. For individual images, each frame is saved directly.
+1. **Export**: The app extracts each frame, saves it as a temporary PNG, sends it to the Vexy Lines engine via MCP for style transfer, rasterises the resulting SVG, and writes the output. For MP4, frames go through OpenCV's VideoWriter. For individual images, each frame is saved directly.
 
 ### Audio passthrough
 
 The audio toggle (♪ switch) appears only when **all five conditions** are met:
 
 1. A video with an audio track is loaded
-2. Export format is MP4
-3. The full frame range is selected (first frame to last)
-4. You're on the Video tab
-5. The video actually has an audio stream (detected via ffprobe)
+1. Export format is MP4
+1. The full frame range is selected (first frame to last)
+1. You're on the Video tab
+1. The video actually has an audio stream (detected via ffprobe)
 
 Why the full-range restriction? Re-encoding a frame subset with the original audio would produce mismatched timing. For partial ranges, the audio is silently dropped.
 
@@ -180,11 +180,11 @@ For raster output (PNG, JPG, MP4 frames), the SVG is then rasterised using svgla
 
 Select a second `.lines` file in the **End Style** tab to enable style interpolation across a batch:
 
-| Position in sequence | Style blend |
-|---------------------|-------------|
-| First input | 100% primary style |
-| Middle inputs | Proportional blend |
-| Last input | 100% end style |
+| Position in sequence | Style blend        |
+| -------------------- | ------------------ |
+| First input          | 100% primary style |
+| Middle inputs        | Proportional blend |
+| Last input           | 100% end style     |
 
 The blend factor `t` for item `i` of `N` total items is `i / (N - 1)`. Both styles must be structurally compatible: same number of groups, layers, and fills, with matching fill types. If they don't match, the export will report an error ("Start and end styles have incompatible structures").
 
@@ -204,13 +204,13 @@ Export as [SVG ▾]  [— ▾]  ♪ ○       [Export ▶]
 
 ### Format
 
-| Format | Notes |
-|--------|-------|
-| **SVG** | Vector output: no size scaling needed |
-| **PNG** | Raster, supports 1x–4x upscale |
-| **JPG** | Raster, supports 1x–4x upscale |
-| **MP4** | Re-encoded video with styled frames (use with Video tab) |
-| **LINES** | Direct file copy, no processing (use with Lines tab) |
+| Format    | Notes                                                    |
+| --------- | -------------------------------------------------------- |
+| **SVG**   | Vector output: no size scaling needed                    |
+| **PNG**   | Raster, supports 1x–4x upscale                           |
+| **JPG**   | Raster, supports 1x–4x upscale                           |
+| **MP4**   | Re-encoded video with styled frames (use with Video tab) |
+| **LINES** | Direct file copy, no processing (use with Lines tab)     |
 
 The format dropdown always shows all five options. Not every format makes sense on every tab. For example, MP4 only works with video input and LINES only works with .lines input. If you pick an unsupported combination, the export will tell you.
 
@@ -248,13 +248,13 @@ For batch exports (multiple images), a single file failure logs a warning and co
 
 Drop files directly onto the app:
 
-| Drop target | Accepts |
-|-------------|---------|
-| Lines file list or preview | `.lines` files |
-| Images file list or preview | Image files (PNG, JPG, etc.) |
-| Video preview areas or path label | Video files |
-| Style preview or path label | `.lines` files (loads as style) |
-| End Style preview or path label | `.lines` files (loads as end style) |
+| Drop target                       | Accepts                             |
+| --------------------------------- | ----------------------------------- |
+| Lines file list or preview        | `.lines` files                      |
+| Images file list or preview       | Image files (PNG, JPG, etc.)        |
+| Video preview areas or path label | Video files                         |
+| Style preview or path label       | `.lines` files (loads as style)     |
+| End Style preview or path label   | `.lines` files (loads as end style) |
 
 The app filters by extension based on the drop target. Drop a PNG on the Lines list and nothing happens: no error, no action.
 

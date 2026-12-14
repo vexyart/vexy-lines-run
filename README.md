@@ -11,8 +11,8 @@ pip install vexy-lines-run
 ```
 
 Core dependencies (CustomTkinter, tkinterdnd2, CTkMenuBarPlus, Pillow, loguru)
-install automatically.  Video processing dependencies (OpenCV, PyAV) are pulled
-in transitively by `vexy-lines-apy`.  To pin them explicitly:
+install automatically. Video processing dependencies (OpenCV, PyAV) are pulled
+in transitively by `vexy-lines-apy`. To pin them explicitly:
 
 ```bash
 pip install "vexy-lines-run[video]"
@@ -73,12 +73,12 @@ See the [full guide](https://vexyart.github.io/vexy-lines/vexy-lines-apy/ai-rena
 
 **Export formats**
 
-| Format | Notes |
-|--------|-------|
-| SVG | Vector output from the style engine |
-| PNG / JPG | Raster, with optional 2× upscale |
-| MP4 | Re-encoded video with styled frames, optional audio |
-| LINES | Copy `.lines` files directly (Lines tab only) |
+| Format    | Notes                                               |
+| --------- | --------------------------------------------------- |
+| SVG       | Vector output from the style engine                 |
+| PNG / JPG | Raster, with optional 2× upscale                    |
+| MP4       | Re-encoded video with styled frames, optional audio |
+| LINES     | Copy `.lines` files directly (Lines tab only)       |
 
 **Drag-and-drop** onto any input list (via `tkinterdnd2`)
 

@@ -13,55 +13,50 @@ description = "GUI desktop application for Vexy Lines style transfer"
 readme = "README.md"
 requires-python = ">=3.11,<3.14"
 keywords = [
-    "vexy-lines",
-    "vector-art",
-    "gui",
-    "style-transfer",
-    "creative-tools",
-    "desktop-app",
+  "vexy-lines",
+  "vector-art",
+  "gui",
+  "style-transfer",
+  "creative-tools",
+  "desktop-app",
 ]
 dynamic = ["version"]
 
 classifiers = [
-    "Development Status :: 4 - Beta",
-    "Programming Language :: Python",
-    "Programming Language :: Python :: 3.11",
-    "Programming Language :: Python :: 3.12",
-    "Programming Language :: Python :: 3.13",
-    "Programming Language :: Python :: Implementation :: CPython",
-    "Operating System :: OS Independent",
-    "License :: OSI Approved :: MIT License",
-    "Intended Audience :: End Users/Desktop",
-    "Topic :: Multimedia :: Graphics",
-    "Typing :: Typed",
+  "Development Status :: 4 - Beta",
+  "Programming Language :: Python",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: Implementation :: CPython",
+  "Operating System :: OS Independent",
+  "License :: OSI Approved :: MIT License",
+  "Intended Audience :: End Users/Desktop",
+  "Topic :: Multimedia :: Graphics",
+  "Typing :: Typed",
 ]
 
 dependencies = [
-    "vexy-lines-py>=1.0.13",
-    "vexy-lines-apy>=1.0.20",
-    "customtkinter>=5.2.2",
-    "tkinterdnd2>=0.3.0",
-    "CTkMenuBarPlus>=0.1.3",
-    "Pillow>=10.0.0",
-    "show-in-file-manager>=1.1.4",
-    "loguru>=0.7.2",
-    "typing-extensions>=4.0",
-    "pyperclip>=1.8.0",
+  "vexy-lines-py>=1.0.13",
+  "vexy-lines-apy>=1.0.20",
+  "customtkinter>=5.2.2",
+  "tkinterdnd2>=0.3.0",
+  "CTkMenuBarPlus>=0.1.3",
+  "Pillow>=10.0.0",
+  "show-in-file-manager>=1.1.4",
+  "loguru>=0.7.2",
+  "typing-extensions>=4.0",
+  "pyperclip>=1.8.0",
 ]
 
 [project.optional-dependencies]
 # AI-assisted rename (Lines ▸ AI Rename Layers & Fills): pulls the apy VLM extras.
-ai = [
-    "vexy-lines-apy[ai]>=1.0.20",
-]
+ai = ["vexy-lines-apy[ai]>=1.0.20"]
 # Video processing (per-frame style transfer, MP4 export, audio passthrough).
 # These dependencies are pulled in transitively by vexy-lines-apy for most
 # installs.  Declare them explicitly here if you need to pin versions or if
 # your environment strips transitive extras.
-video = [
-    "opencv-python-headless>=4.8.0",
-    "av>=12.0.0",
-]
+video = ["opencv-python-headless>=4.8.0", "av>=12.0.0"]
 
 [[project.authors]]
 name = "Fontlab Ltd."
@@ -85,19 +80,14 @@ vexy-lines-run = "vexy_lines_run.__main__:main"
 # BUILD SYSTEM
 # -----------------------------------------------------------------------------
 [build-system]
-requires = [
-    "hatchling>=1.27.0",
-    "hatch-vcs>=0.4.0",
-]
+requires = ["hatchling>=1.27.0", "hatch-vcs>=0.4.0"]
 build-backend = "hatchling.build"
 
 # -----------------------------------------------------------------------------
 # HATCH BUILD
 # -----------------------------------------------------------------------------
 [tool.hatch.build]
-include = [
-    "src/vexy_lines_run/py.typed",
-]
+include = ["src/vexy_lines_run/py.typed"]
 exclude = ["**/__pycache__", "**/.pytest_cache", "**/.mypy_cache"]
 
 [tool.hatch.build.targets.wheel]
@@ -119,21 +109,27 @@ allow-direct-references = true
 # -----------------------------------------------------------------------------
 [tool.hatch.envs.default]
 dependencies = [
-    "ruff>=0.9.7",
-    "mypy>=1.15.0",
-    "pytest>=8.3.4",
-    "pytest-cov>=6.0.0",
-    "mkdocs>=1.6",
-    "mkdocs-materialx>=2.0",
-    "Pygments>=2.18,<2.19",
+  "ruff>=0.9.7",
+  "mypy>=1.15.0",
+  "pytest>=8.3.4",
+  "pytest-cov>=6.0.0",
+  "mkdocs>=1.6",
+  "mkdocs-materialx>=2.0",
+  "Pygments>=2.18,<2.19",
 ]
 
 [tool.hatch.envs.default.scripts]
 test = "pytest {args:tests}"
 test-cov = "pytest --cov-report=term-missing --cov-config=pyproject.toml --cov=src/vexy_lines_run --cov=tests {args:tests}"
 type-check = "mypy src/vexy_lines_run tests"
-lint = ["ruff check src/vexy_lines_run tests", "ruff format --check --respect-gitignore src/vexy_lines_run tests"]
-fmt = ["ruff format --respect-gitignore src/vexy_lines_run tests", "ruff check --fix src/vexy_lines_run tests"]
+lint = [
+  "ruff check src/vexy_lines_run tests",
+  "ruff format --check --respect-gitignore src/vexy_lines_run tests",
+]
+fmt = [
+  "ruff format --respect-gitignore src/vexy_lines_run tests",
+  "ruff check --fix src/vexy_lines_run tests",
+]
 
 [[tool.hatch.envs.all.matrix]]
 python = ["3.11", "3.12", "3.13"]
@@ -141,31 +137,31 @@ python = ["3.11", "3.12", "3.13"]
 [tool.hatch.envs.lint]
 detached = true
 dependencies = [
-    "ruff>=0.9.7",
-    "mypy>=1.15.0",
-    "vexy-lines-apy>=1.0.20",
-    "customtkinter>=5.2.2",
-    "tkinterdnd2>=0.3.0",
-    "CTkMenuBarPlus>=0.1.3",
-    "Pillow>=10.0.0",
-    "show-in-file-manager>=1.1.4",
-    "loguru>=0.7.2",
-    "typing-extensions>=4.0",
-    "opencv-python-headless>=4.8.0",
-    "av>=12.0.0",
-    "pytest>=8.3.4",
+  "ruff>=0.9.7",
+  "mypy>=1.15.0",
+  "vexy-lines-apy>=1.0.20",
+  "customtkinter>=5.2.2",
+  "tkinterdnd2>=0.3.0",
+  "CTkMenuBarPlus>=0.1.3",
+  "Pillow>=10.0.0",
+  "show-in-file-manager>=1.1.4",
+  "loguru>=0.7.2",
+  "typing-extensions>=4.0",
+  "opencv-python-headless>=4.8.0",
+  "av>=12.0.0",
+  "pytest>=8.3.4",
 ]
 
 [tool.hatch.envs.lint.scripts]
 typing = "mypy --install-types --non-interactive {args:src/vexy_lines_run tests}"
-style = ["ruff check {args:.}", "ruff format --check --respect-gitignore {args:.}"]
+style = [
+  "ruff check {args:.}",
+  "ruff format --check --respect-gitignore {args:.}",
+]
 fmt = ["ruff format --respect-gitignore {args:.}", "ruff check --fix {args:.}"]
 
 [tool.hatch.envs.test]
-dependencies = [
-    "pytest>=8.3.4",
-    "pytest-cov>=6.0.0",
-]
+dependencies = ["pytest>=8.3.4", "pytest-cov>=6.0.0"]
 
 [tool.hatch.envs.test.scripts]
 test = "python -m pytest {args:tests}"
@@ -180,11 +176,11 @@ tests = ["tests", "*/vexy-lines-run/tests"]
 
 [tool.coverage.report]
 exclude_lines = [
-    "no cov",
-    "if __name__ == .__main__.:",
-    "if TYPE_CHECKING:",
-    "pass",
-    "raise NotImplementedError",
+  "no cov",
+  "if __name__ == .__main__.:",
+  "if TYPE_CHECKING:",
+  "pass",
+  "raise NotImplementedError",
 ]
 
 [tool.coverage.run]
@@ -201,7 +197,22 @@ strict = true
 warn_return_any = true
 warn_unused_configs = true
 disallow_untyped_defs = true
-disable_error_code = ["attr-defined", "no-untyped-def", "no-untyped-call", "unreachable", "arg-type", "assignment", "index", "type-arg", "comparison-overlap", "no-any-return", "no-redef", "has-type", "misc", "unused-ignore"]
+disable_error_code = [
+  "attr-defined",
+  "no-untyped-def",
+  "no-untyped-call",
+  "unreachable",
+  "arg-type",
+  "assignment",
+  "index",
+  "type-arg",
+  "comparison-overlap",
+  "no-any-return",
+  "no-redef",
+  "has-type",
+  "misc",
+  "unused-ignore",
+]
 disallow_incomplete_defs = true
 check_untyped_defs = true
 disallow_untyped_decorators = true
@@ -218,13 +229,13 @@ disallow_incomplete_defs = false
 
 [[tool.mypy.overrides]]
 module = [
-    "customtkinter.*",
-    "tkinterdnd2.*",
-    "CTkMenuBarPlus.*",
-    "CTkToolTip.*",
-    "cv2.*",
-    "resvg.*",
-    "svglab.*",
+  "customtkinter.*",
+  "tkinterdnd2.*",
+  "CTkMenuBarPlus.*",
+  "CTkToolTip.*",
+  "cv2.*",
+  "resvg.*",
+  "svglab.*",
 ]
 ignore_missing_imports = true
 
@@ -252,13 +263,46 @@ line-length = 120
 
 [tool.ruff.lint]
 select = [
-    "A", "ARG", "ASYNC", "B", "C", "DTZ", "E", "EM", "F", "FBT", "I", "ICN",
-    "RSE", "RUF", "S", "SIM", "T", "TID", "UP", "W", "YTT",
+  "A",
+  "ARG",
+  "ASYNC",
+  "B",
+  "C",
+  "DTZ",
+  "E",
+  "EM",
+  "F",
+  "FBT",
+  "I",
+  "ICN",
+  "RSE",
+  "RUF",
+  "S",
+  "SIM",
+  "T",
+  "TID",
+  "UP",
+  "W",
+  "YTT",
 ]
 ignore = [
-    "B027", "C901", "FBT003", "PLR0911", "PLR0912", "PLR0913", "PLR0915",
-    "PLR1714", "PLW0603", "PT013", "PTH123", "PYI056", "S105", "S106",
-    "S107", "S110", "SIM102",
+  "B027",
+  "C901",
+  "FBT003",
+  "PLR0911",
+  "PLR0912",
+  "PLR0913",
+  "PLR0915",
+  "PLR1714",
+  "PLW0603",
+  "PT013",
+  "PTH123",
+  "PYI056",
+  "S105",
+  "S106",
+  "S107",
+  "S110",
+  "SIM102",
 ]
 unfixable = ["F401"]
 

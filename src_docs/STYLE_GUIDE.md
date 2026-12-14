@@ -6,7 +6,7 @@ Rules for writing `vexy-lines-run` documentation.
 
 - **Second person, active voice.** "Click **+** to add files" not "Files can be
   added by clicking the plus button."
-- **Direct.** State what the user does and what happens.  Omit filler phrases
+- **Direct.** State what the user does and what happens. Omit filler phrases
   ("simply", "just", "easily", "please note that").
 - **Precise over friendly.** "The toggle is hidden when format is not MP4" is
   better than "The audio toggle might not show up in some cases."
@@ -15,8 +15,8 @@ Rules for writing `vexy-lines-run` documentation.
 ## Structure
 
 - Start every page with a one-sentence statement of purpose.
-- Use H2 (`##`) for major sections, H3 (`###`) for subsections.  Avoid H4.
-- Lead with the common case.  Put edge cases, errors, and caveats in later
+- Use H2 (`##`) for major sections, H3 (`###`) for subsections. Avoid H4.
+- Lead with the common case. Put edge cases, errors, and caveats in later
   sections or collapsed admonitions.
 - Tables for comparisons (format options, platform notes, error messages).
 - Fenced code blocks for every command, snippet, and file path.
@@ -24,7 +24,7 @@ Rules for writing `vexy-lines-run` documentation.
 ## Language
 
 - Package name: `vexy-lines-run` (lowercase, hyphenated) in prose and as the
-  PyPI name.  `vexy_lines_run` only in Python import paths.
+  PyPI name. `vexy_lines_run` only in Python import paths.
 - "The app" not "the application" or "the tool."
 - "Export ▶" (with the Unicode play symbol) when referring to the button label.
 - "Style panel" not "style picker" or "style selector."
@@ -96,10 +96,10 @@ End each changelog entry with `- **test**: N tests passing.`
 New pages go in `mkdocs.yml` under `nav:` in logical reading order:
 
 1. Overview / index
-2. Installation and troubleshooting
-3. User-facing guides (GUI Tour, GUI Guide)
-4. Technical reference (video processing, API reference)
-5. Examples
-6. Changelog
+1. Installation and troubleshooting
+1. User-facing guides (GUI Tour, GUI Guide)
+1. Technical reference (video processing, API reference)
+1. Examples
+1. Changelog
 
 Do not nest nav entries more than one level deep.

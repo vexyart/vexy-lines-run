@@ -24,27 +24,27 @@ app.mainloop()
 
 **Key instance attributes:**
 
-| Attribute | Type | Description |
-|-----------|------|-------------|
-| `format_var` | `tk.StringVar` | Current export format ("SVG", "PNG", "JPG", "MP4", "LINES") |
-| `size_var` | `tk.StringVar` | Current size multiplier ("1x", "2x", "3x", "4x", or "—") |
-| `audio_var` | `tk.BooleanVar` | Include audio in video exports |
-| `inputs_tabview` | `CTkTabview` | The Lines/Images/Video tab container |
-| `styles_tabview` | `CTkTabview` | The Style/End Style tab container |
-| `convert_button` | `CTkButton` | The Export/Stop button |
+| Attribute        | Type            | Description                                                 |
+| ---------------- | --------------- | ----------------------------------------------------------- |
+| `format_var`     | `tk.StringVar`  | Current export format ("SVG", "PNG", "JPG", "MP4", "LINES") |
+| `size_var`       | `tk.StringVar`  | Current size multiplier ("1x", "2x", "3x", "4x", or "—")    |
+| `audio_var`      | `tk.BooleanVar` | Include audio in video exports                              |
+| `inputs_tabview` | `CTkTabview`    | The Lines/Images/Video tab container                        |
+| `styles_tabview` | `CTkTabview`    | The Style/End Style tab container                           |
+| `convert_button` | `CTkButton`     | The Export/Stop button                                      |
 
 **Internal state (not part of public API but useful to understand):**
 
-| Attribute | Type | Description |
-|-----------|------|-------------|
-| `_style_paths` | `dict[str, str \| None]` | Maps `"start"`/`"end"` to loaded style file paths |
-| `_image_paths` | `list[str]` | Loaded image file paths |
-| `_lines_paths` | `list[str]` | Loaded .lines file paths |
-| `_video_path` | `str` | Loaded video file path (empty if none) |
-| `_video_total_frames` | `int` | Frame count of loaded video |
-| `_video_has_audio` | `bool` | Whether loaded video has an audio stream |
-| `_video_range` | `tuple[int, int]` | Selected frame range (1-indexed, inclusive) |
-| `_output_path` | `str` | Last selected output directory or file path |
+| Attribute             | Type                     | Description                                       |
+| --------------------- | ------------------------ | ------------------------------------------------- |
+| `_style_paths`        | `dict[str, str \| None]` | Maps `"start"`/`"end"` to loaded style file paths |
+| `_image_paths`        | `list[str]`              | Loaded image file paths                           |
+| `_lines_paths`        | `list[str]`              | Loaded .lines file paths                          |
+| `_video_path`         | `str`                    | Loaded video file path (empty if none)            |
+| `_video_total_frames` | `int`                    | Frame count of loaded video                       |
+| `_video_has_audio`    | `bool`                   | Whether loaded video has an audio stream          |
+| `_video_range`        | `tuple[int, int]`        | Selected frame range (1-indexed, inclusive)       |
+| `_output_path`        | `str`                    | Last selected output directory or file path       |
 
 ### `launch() -> None`
 
@@ -69,7 +69,7 @@ app.after(100, lambda: app.attributes("-topmost", False))
 app.mainloop()
 ```
 
----
+______________________________________________________________________
 
 ## Processing
 
@@ -95,33 +95,33 @@ process_export(
 
 **Parameters:**
 
-| Parameter | Type | Default | Description |
-|-----------|------|---------|-------------|
-| `mode` | `str` | — | `"lines"`, `"images"`, or `"video"` |
-| `input_paths` | `list[str]` | — | Paths to input files. For video mode, a single-element list with the video path. |
-| `style_path` | `str \| None` | — | Path to primary `.lines` style file, or `None` |
-| `end_style_path` | `str \| None` | — | Path to end `.lines` style file for interpolation, or `None` |
-| `output_path` | `str` | — | Output directory (or `.mp4` filepath for video MP4 mode) |
-| `fmt` | `str` | — | `"SVG"`, `"PNG"`, `"JPG"`, `"MP4"`, or `"LINES"` |
-| `size` | `str` | — | `"1x"`, `"2x"`, `"3x"`, `"4x"`, or `"—"` |
-| `audio` | `bool` | — | Include audio track in MP4 output (keyword-only) |
-| `frame_range` | `tuple[int, int] \| None` | — | Start and end frame numbers (1-indexed, inclusive) for video mode. `None` means all frames. (keyword-only) |
-| `on_progress` | `Callable[[int, int, str], None] \| None` | `None` | Called with `(current, total, message)` after each file/frame |
-| `on_complete` | `Callable[[str], None] \| None` | `None` | Called with a summary message on success |
-| `on_error` | `Callable[[str], None] \| None` | `None` | Called with an error message on failure |
+| Parameter        | Type                                      | Default | Description                                                                                                |
+| ---------------- | ----------------------------------------- | ------- | ---------------------------------------------------------------------------------------------------------- |
+| `mode`           | `str`                                     | —       | `"lines"`, `"images"`, or `"video"`                                                                        |
+| `input_paths`    | `list[str]`                               | —       | Paths to input files. For video mode, a single-element list with the video path.                           |
+| `style_path`     | `str \| None`                             | —       | Path to primary `.lines` style file, or `None`                                                             |
+| `end_style_path` | `str \| None`                             | —       | Path to end `.lines` style file for interpolation, or `None`                                               |
+| `output_path`    | `str`                                     | —       | Output directory (or `.mp4` filepath for video MP4 mode)                                                   |
+| `fmt`            | `str`                                     | —       | `"SVG"`, `"PNG"`, `"JPG"`, `"MP4"`, or `"LINES"`                                                           |
+| `size`           | `str`                                     | —       | `"1x"`, `"2x"`, `"3x"`, `"4x"`, or `"—"`                                                                   |
+| `audio`          | `bool`                                    | —       | Include audio track in MP4 output (keyword-only)                                                           |
+| `frame_range`    | `tuple[int, int] \| None`                 | —       | Start and end frame numbers (1-indexed, inclusive) for video mode. `None` means all frames. (keyword-only) |
+| `on_progress`    | `Callable[[int, int, str], None] \| None` | `None`  | Called with `(current, total, message)` after each file/frame                                              |
+| `on_complete`    | `Callable[[str], None] \| None`           | `None`  | Called with a summary message on success                                                                   |
+| `on_error`       | `Callable[[str], None] \| None`           | `None`  | Called with an error message on failure                                                                    |
 
 Note: `audio` and `frame_range` are keyword-only parameters.
 
 **Mode behavior:**
 
-| Mode | Style required? | What happens |
-|------|----------------|-------------|
-| `"lines"` + LINES | No | File copy to output directory |
-| `"lines"` + PNG/JPG | No | Extracts embedded preview image from each .lines file |
-| `"lines"` + SVG | N/A | Returns error: SVG export from .lines requires Images mode with a style |
-| `"images"` | Yes | Applies style to each image via MCP. Each image → new Vexy Lines document → apply fill tree → render → export SVG → optionally rasterise |
-| `"video"` + MP4 | Yes | Full video re-encode with per-frame style transfer. Audio passthrough when `audio=True` and source has audio and full range selected. |
-| `"video"` + PNG/JPG/SVG | Yes | Extracts frames, styles each one, saves as `frame_NNNNNN.ext` |
+| Mode                    | Style required? | What happens                                                                                                                             |
+| ----------------------- | --------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| `"lines"` + LINES       | No              | File copy to output directory                                                                                                            |
+| `"lines"` + PNG/JPG     | No              | Extracts embedded preview image from each .lines file                                                                                    |
+| `"lines"` + SVG         | N/A             | Returns error: SVG export from .lines requires Images mode with a style                                                                  |
+| `"images"`              | Yes             | Applies style to each image via MCP. Each image → new Vexy Lines document → apply fill tree → render → export SVG → optionally rasterise |
+| `"video"` + MP4         | Yes             | Full video re-encode with per-frame style transfer. Audio passthrough when `audio=True` and source has audio and full range selected.    |
+| `"video"` + PNG/JPG/SVG | Yes             | Extracts frames, styles each one, saves as `frame_NNNNNN.ext`                                                                            |
 
 **Callbacks** are invoked on the calling thread. When `App` uses this function, it marshals them to the main Tk thread via `self.after(0, callback)`.
 
@@ -131,13 +131,13 @@ Note: `audio` and `frame_range` are keyword-only parameters.
 
 The `size` string is parsed internally by `_parse_size_multiplier()`:
 
-| Input | Multiplier | Effect |
-|-------|-----------|--------|
-| `"1x"` | 1.0 | Original resolution |
-| `"2x"` | 2.0 | Double width and height (Lanczos resampling) |
-| `"3x"` | 3.0 | Triple |
-| `"4x"` | 4.0 | Quadruple |
-| `"—"` | 1.0 | Same as 1x (used for SVG/LINES) |
+| Input  | Multiplier | Effect                                       |
+| ------ | ---------- | -------------------------------------------- |
+| `"1x"` | 1.0        | Original resolution                          |
+| `"2x"` | 2.0        | Double width and height (Lanczos resampling) |
+| `"3x"` | 3.0        | Triple                                       |
+| `"4x"` | 4.0        | Quadruple                                    |
+| `"—"`  | 1.0        | Same as 1x (used for SVG/LINES)              |
 
 Values below 1.0 are clamped to 1.0.
 
@@ -155,18 +155,18 @@ The final call is always `(total, total, "Done")` on success.
 
 All exceptions inside `process_export()` are caught and routed to `on_error`. The function never raises. Error messages include:
 
-| Error | Cause |
-|-------|-------|
-| `"No input files selected."` | Empty `input_paths` list |
-| `"A style file is required for Images mode."` | `style_path` is `None` in images mode |
-| `"A style file is required for Video mode."` | `style_path` is `None` in video mode |
-| `"Failed to read style: ..."` | Style .lines file can't be parsed |
-| `"Start and end styles have incompatible structures."` | End style doesn't match start style's fill tree |
-| `"MCP error: ...\n\nMake sure Vexy Lines is running."` | MCP connection refused or tool call failed |
-| `"SVG export from .lines files requires the Vexy Lines app (MCP)."` | SVG format selected in lines mode |
-| `"Unsupported format for Lines mode: ..."` | Invalid format for the mode |
+| Error                                                               | Cause                                           |
+| ------------------------------------------------------------------- | ----------------------------------------------- |
+| `"No input files selected."`                                        | Empty `input_paths` list                        |
+| `"A style file is required for Images mode."`                       | `style_path` is `None` in images mode           |
+| `"A style file is required for Video mode."`                        | `style_path` is `None` in video mode            |
+| `"Failed to read style: ..."`                                       | Style .lines file can't be parsed               |
+| `"Start and end styles have incompatible structures."`              | End style doesn't match start style's fill tree |
+| `"MCP error: ...\n\nMake sure Vexy Lines is running."`              | MCP connection refused or tool call failed      |
+| `"SVG export from .lines files requires the Vexy Lines app (MCP)."` | SVG format selected in lines mode               |
+| `"Unsupported format for Lines mode: ..."`                          | Invalid format for the mode                     |
 
----
+______________________________________________________________________
 
 ## Video
 
@@ -203,6 +203,7 @@ print(f"Audio: {'yes' if info.has_audio else 'no'}")
 ```
 
 **Raises:**
+
 - `RuntimeError` if the video file can't be opened
 - `ImportError` if opencv-python-headless is not installed
 
@@ -236,26 +237,27 @@ info = process_video(
 
 **Parameters:**
 
-| Parameter | Type | Default | Description |
-|-----------|------|---------|-------------|
-| `input_path` | `str \| Path` | — | Source video file |
-| `output_path` | `str \| Path` | — | Destination video file |
-| `fill_type` | `str` | `"linear"` | Fill algorithm name |
-| `color` | `str` | `"#000000"` | Fill colour as hex string |
-| `interval` | `float` | `20` | Spacing between strokes in pixels |
-| `thickness` | `float` | `15` | Maximum stroke thickness |
-| `thickness_min` | `float` | `0` | Minimum stroke thickness |
-| `dpi` | `int` | `72` | Document DPI for the Vexy Lines engine |
-| `frame_params` | `Callable[[int, int], dict] \| None` | `None` | Called with `(frame_index, total_frames)`, returns fill parameter overrides. When `None`, angle rotates from 0 to 180 degrees across the video. |
-| `max_frames` | `int \| None` | `None` | Limit processing to first N frames |
-| `on_progress` | `Callable[[int, int], None] \| None` | `None` | Called with `(frame_index, total_frames)` after each frame |
-| `host` | `str` | `"127.0.0.1"` | MCP server host |
-| `port` | `int` | `47384` | MCP server port |
-| `timeout` | `float` | `60.0` | Render timeout per frame in seconds |
+| Parameter       | Type                                 | Default       | Description                                                                                                                                     |
+| --------------- | ------------------------------------ | ------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
+| `input_path`    | `str \| Path`                        | —             | Source video file                                                                                                                               |
+| `output_path`   | `str \| Path`                        | —             | Destination video file                                                                                                                          |
+| `fill_type`     | `str`                                | `"linear"`    | Fill algorithm name                                                                                                                             |
+| `color`         | `str`                                | `"#000000"`   | Fill colour as hex string                                                                                                                       |
+| `interval`      | `float`                              | `20`          | Spacing between strokes in pixels                                                                                                               |
+| `thickness`     | `float`                              | `15`          | Maximum stroke thickness                                                                                                                        |
+| `thickness_min` | `float`                              | `0`           | Minimum stroke thickness                                                                                                                        |
+| `dpi`           | `int`                                | `72`          | Document DPI for the Vexy Lines engine                                                                                                          |
+| `frame_params`  | `Callable[[int, int], dict] \| None` | `None`        | Called with `(frame_index, total_frames)`, returns fill parameter overrides. When `None`, angle rotates from 0 to 180 degrees across the video. |
+| `max_frames`    | `int \| None`                        | `None`        | Limit processing to first N frames                                                                                                              |
+| `on_progress`   | `Callable[[int, int], None] \| None` | `None`        | Called with `(frame_index, total_frames)` after each frame                                                                                      |
+| `host`          | `str`                                | `"127.0.0.1"` | MCP server host                                                                                                                                 |
+| `port`          | `int`                                | `47384`       | MCP server port                                                                                                                                 |
+| `timeout`       | `float`                              | `60.0`        | Render timeout per frame in seconds                                                                                                             |
 
 **Returns:** `VideoInfo` of the input video.
 
 **Raises:**
+
 - `ImportError` if required packages are missing
 - `MCPError` if the MCP server is unreachable
 
@@ -283,26 +285,26 @@ info = process_video_with_style(
 
 **Parameters:**
 
-| Parameter | Type | Default | Description |
-|-----------|------|---------|-------------|
-| `input_path` | `str \| Path` | — | Source video file |
-| `output_path` | `str \| Path` | — | Destination video file |
-| `style` | `Style` | — | Start style object (from `extract_style()`) |
-| `end_style` | `Style \| None` | `None` | End style for interpolation |
-| `dpi` | `int` | `72` | Document DPI |
-| `max_frames` | `int \| None` | `None` | Limit frames from start_frame |
-| `start_frame` | `int` | `0` | First frame to process (0-based, inclusive) |
-| `end_frame` | `int \| None` | `None` | Last frame to process (0-based, exclusive). `None` = all frames. |
-| `on_progress` | `Callable[[int, int], None] \| None` | `None` | Called with `(frame_index, total_frames)` |
-| `host` | `str` | `"127.0.0.1"` | MCP server host |
-| `port` | `int` | `47384` | MCP server port |
-| `timeout` | `float` | `60.0` | Render timeout per frame |
+| Parameter     | Type                                 | Default       | Description                                                      |
+| ------------- | ------------------------------------ | ------------- | ---------------------------------------------------------------- |
+| `input_path`  | `str \| Path`                        | —             | Source video file                                                |
+| `output_path` | `str \| Path`                        | —             | Destination video file                                           |
+| `style`       | `Style`                              | —             | Start style object (from `extract_style()`)                      |
+| `end_style`   | `Style \| None`                      | `None`        | End style for interpolation                                      |
+| `dpi`         | `int`                                | `72`          | Document DPI                                                     |
+| `max_frames`  | `int \| None`                        | `None`        | Limit frames from start_frame                                    |
+| `start_frame` | `int`                                | `0`           | First frame to process (0-based, inclusive)                      |
+| `end_frame`   | `int \| None`                        | `None`        | Last frame to process (0-based, exclusive). `None` = all frames. |
+| `on_progress` | `Callable[[int, int], None] \| None` | `None`        | Called with `(frame_index, total_frames)`                        |
+| `host`        | `str`                                | `"127.0.0.1"` | MCP server host                                                  |
+| `port`        | `int`                                | `47384`       | MCP server port                                                  |
+| `timeout`     | `float`                              | `60.0`        | Render timeout per frame                                         |
 
 **Returns:** `VideoInfo` of the input video.
 
 **Note:** `start_frame` and `end_frame` are 0-based in this function, unlike the GUI which presents 1-indexed values to the user.
 
----
+______________________________________________________________________
 
 ## Widgets
 
@@ -326,40 +328,40 @@ slider.pack(fill="x", padx=10)
 
 **Constructor parameters:**
 
-| Parameter | Type | Default | Description |
-|-----------|------|---------|-------------|
-| `master` | widget | — | Parent widget |
-| `width` | `int` | `200` | Widget width (horizontal) or `16` (vertical) |
-| `height` | `int` | `16` | Widget height (horizontal) or `200` (vertical) |
-| `corner_radius` | `int` | auto | Track corner radius |
-| `button_corner_radius` | `int` | auto | Thumb corner radius |
-| `border_width` | `int` | `0` | Track border width |
-| `button_length` | `int` | auto | Thumb width in pixels |
-| `fg_color` | `str \| tuple` | theme | Track background color |
-| `border_color` | `str \| tuple` | theme | Track border color |
-| `progress_color` | `str \| tuple` | theme | Color of the bar between thumbs |
-| `button_color` | `str \| tuple` | theme | Thumb color (or tuple for individual thumbs) |
-| `button_hover_color` | `str \| tuple` | theme | Thumb color on hover |
-| `from_` | `float` | `0` | Minimum output value |
-| `to` | `float` | `1` | Maximum output value |
-| `number_of_steps` | `int \| None` | `None` | Quantize to this many steps (e.g. 100 for integer percentages) |
-| `state` | `str` | `"normal"` | `"normal"` or `"disabled"` |
-| `hover` | `bool` | `True` | Enable hover highlighting on thumbs |
-| `command` | `callable \| None` | `None` | Called with `(low, high)` on every value change |
-| `variables` | `tuple[tk.Variable, tk.Variable] \| None` | `None` | Bind to two Tk variables for two-way sync |
-| `orientation` | `str` | `"horizontal"` | `"horizontal"` or `"vertical"` |
+| Parameter              | Type                                      | Default        | Description                                                    |
+| ---------------------- | ----------------------------------------- | -------------- | -------------------------------------------------------------- |
+| `master`               | widget                                    | —              | Parent widget                                                  |
+| `width`                | `int`                                     | `200`          | Widget width (horizontal) or `16` (vertical)                   |
+| `height`               | `int`                                     | `16`           | Widget height (horizontal) or `200` (vertical)                 |
+| `corner_radius`        | `int`                                     | auto           | Track corner radius                                            |
+| `button_corner_radius` | `int`                                     | auto           | Thumb corner radius                                            |
+| `border_width`         | `int`                                     | `0`            | Track border width                                             |
+| `button_length`        | `int`                                     | auto           | Thumb width in pixels                                          |
+| `fg_color`             | `str \| tuple`                            | theme          | Track background color                                         |
+| `border_color`         | `str \| tuple`                            | theme          | Track border color                                             |
+| `progress_color`       | `str \| tuple`                            | theme          | Color of the bar between thumbs                                |
+| `button_color`         | `str \| tuple`                            | theme          | Thumb color (or tuple for individual thumbs)                   |
+| `button_hover_color`   | `str \| tuple`                            | theme          | Thumb color on hover                                           |
+| `from_`                | `float`                                   | `0`            | Minimum output value                                           |
+| `to`                   | `float`                                   | `1`            | Maximum output value                                           |
+| `number_of_steps`      | `int \| None`                             | `None`         | Quantize to this many steps (e.g. 100 for integer percentages) |
+| `state`                | `str`                                     | `"normal"`     | `"normal"` or `"disabled"`                                     |
+| `hover`                | `bool`                                    | `True`         | Enable hover highlighting on thumbs                            |
+| `command`              | `callable \| None`                        | `None`         | Called with `(low, high)` on every value change                |
+| `variables`            | `tuple[tk.Variable, tk.Variable] \| None` | `None`         | Bind to two Tk variables for two-way sync                      |
+| `orientation`          | `str`                                     | `"horizontal"` | `"horizontal"` or `"vertical"`                                 |
 
 **Methods:**
 
-| Method | Returns | Description |
-|--------|---------|-------------|
-| `get()` | `tuple[float, float]` | Current `(low, high)` output values |
-| `set(values)` | — | Set both values. Accepts `[low, high]` list. |
-| `configure(**kwargs)` | — | Update any constructor parameter at runtime |
-| `cget(name)` | `object` | Read a property value |
-| `bind(seq, cmd)` | — | Bind an event handler (preserves internal bindings) |
-| `unbind(seq)` | — | Remove an event handler |
-| `focus()` | — | Give keyboard focus to the slider |
+| Method                | Returns               | Description                                         |
+| --------------------- | --------------------- | --------------------------------------------------- |
+| `get()`               | `tuple[float, float]` | Current `(low, high)` output values                 |
+| `set(values)`         | —                     | Set both values. Accepts `[low, high]` list.        |
+| `configure(**kwargs)` | —                     | Update any constructor parameter at runtime         |
+| `cget(name)`          | `object`              | Read a property value                               |
+| `bind(seq, cmd)`      | —                     | Bind an event handler (preserves internal bindings) |
+| `unbind(seq)`         | —                     | Remove an event handler                             |
+| `focus()`             | —                     | Give keyboard focus to the slider                   |
 
 **Interaction behavior:**
 
@@ -371,7 +373,7 @@ slider.pack(fill="x", padx=10)
 
 **Theming:** Follows CustomTkinter's dark/light appearance mode. All colors accept `(light_value, dark_value)` tuples for per-mode styling. The drawing engine auto-selects the best rendering backend for the platform (circle_shapes on macOS, font_shapes elsewhere).
 
----
+______________________________________________________________________
 
 ## Utility functions
 

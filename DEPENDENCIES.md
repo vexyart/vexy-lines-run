@@ -5,10 +5,12 @@
 The `vexy-lines-run` package is the GUI desktop application layer. It relies on the following key dependencies to function:
 
 ### First-Party Dependencies
+
 - **vexy-lines-py**: Required for parsing and handling the `.lines` document data model.
 - **vexy-lines-apy**: Provides the core style engine, MCP client, image-filter chain handling, and centralized export pipeline that the GUI calls.
 
 ### Third-Party Dependencies
+
 - **customtkinter**: Provides modern, customizable, and dark-mode compatible UI widgets on top of standard Tkinter.
 - **tkinterdnd2**: Enables drag-and-drop support natively within the Tkinter/CustomTkinter window.
 - **Pillow**: Used for image loading, manipulation, and displaying preview images within the UI.
